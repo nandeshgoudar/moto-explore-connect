@@ -129,8 +129,9 @@ const ContactSection = () => {
                   <select
                     id="trip"
                     className="w-full px-4 py-3 border border-border rounded-lg focus:ring-2 focus:ring-motoBlue focus:outline-none transition-all"
+                    defaultValue=""
                   >
-                    <option value="" disabled selected>
+                    <option value="" disabled>
                       Select a trip
                     </option>
                     <option value="alpine">Alpine Adventure</option>

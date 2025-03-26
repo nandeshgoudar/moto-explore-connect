@@ -10,44 +10,7 @@ import ContactSection from "../components/ContactSection";
 import Footer from "../components/Footer";
 
 const Index = () => {
-  useEffect(() => {
-    const initAnimations = () => {
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              const animateClass = entry.target.getAttribute("data-animate");
-              if (animateClass) {
-                entry.target.classList.add(animateClass);
-              }
-            }
-          });
-        },
-        {
-          root: null,
-          rootMargin: "0px",
-          threshold: 0.1,
-        }
-      );
-
-      document.querySelectorAll("[data-animate]").forEach((element) => {
-        observer.observe(element);
-      });
-
-      return observer;
-    };
-
-    const observer = initAnimations();
-
-    return () => {
-      if (observer) {
-        document.querySelectorAll("[data-animate]").forEach((element) => {
-          observer.unobserve(element);
-        });
-      }
-    };
-  }, []);
-
+  // Removing the unnecessary animation logic since we're now handling it in the MotionWrapper component
   return (
     <div className="min-h-screen">
       <Navbar />

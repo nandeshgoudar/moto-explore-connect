@@ -21,7 +21,11 @@ const MotionWrapper = ({
       ([entry]) => {
         if (entry.isIntersecting) {
           setTimeout(() => {
-            entry.target.classList.add("animate-in");
+            if (ref.current) {
+              const animateClass = getAnimationClass();
+              ref.current.classList.add(animateClass);
+              ref.current.style.opacity = "1";
+            }
           }, delay);
         }
       },
@@ -42,7 +46,7 @@ const MotionWrapper = ({
         observer.unobserve(currentRef);
       }
     };
-  }, [delay]);
+  }, [delay, direction]);
 
   // Define animation classes based on direction
   const getAnimationClass = () => {
@@ -66,9 +70,8 @@ const MotionWrapper = ({
   return (
     <div 
       ref={ref} 
-      className={`opacity-0 ${className}`}
-      style={{ animationDelay: `${delay}ms`, animationFillMode: "forwards" }}
-      data-animate={getAnimationClass()}
+      className={`opacity-0 transition-all duration-500 ${className}`}
+      style={{ transitionDelay: `${delay}ms` }}
     >
       {children}
     </div>
