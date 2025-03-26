@@ -1,6 +1,7 @@
 
 import { MapPin } from "lucide-react";
 import MotionWrapper from "./MotionWrapper";
+import { Link } from "react-router-dom";
 
 const DestinationsSection = () => {
   const destinations = [
@@ -9,21 +10,24 @@ const DestinationsSection = () => {
       location: "Swiss Alps",
       description: "Conquer winding mountain passes and breathtaking vistas across the Swiss Alps.",
       image: "https://images.unsplash.com/photo-1472396961693-142e6e269027",
-      tags: ["Mountain", "Scenic", "Advanced"]
+      tags: ["Mountain", "Scenic", "Advanced"],
+      link: "/alps-ride"
     },
     {
       title: "Coastal Expedition",
       location: "Pacific Coast Highway",
       description: "Experience the iconic Pacific Coast Highway with spectacular ocean views.",
       image: "https://images.unsplash.com/photo-1465379944081-7f47de8d74ac",
-      tags: ["Coastal", "Relaxed", "Intermediate"]
+      tags: ["Coastal", "Relaxed", "Intermediate"],
+      link: "#contact"
     },
     {
       title: "Desert Odyssey",
       location: "Morocco",
       description: "Journey through the mesmerizing landscapes of Morocco's deserts and ancient cities.",
       image: "https://images.unsplash.com/photo-1482881497185-d4a9ddbe4151",
-      tags: ["Desert", "Cultural", "Challenging"]
+      tags: ["Desert", "Cultural", "Challenging"],
+      link: "#contact"
     }
   ];
 
@@ -70,12 +74,12 @@ const DestinationsSection = () => {
                       </span>
                     ))}
                   </div>
-                  <a
-                    href="#contact"
+                  <Link
+                    to={destination.link}
                     className="inline-block mt-2 text-motoBlue hover:text-motoBlue/80 font-medium transition-colors"
                   >
                     Learn more →
-                  </a>
+                  </Link>
                 </div>
               </div>
             </MotionWrapper>
@@ -84,9 +88,9 @@ const DestinationsSection = () => {
 
         <MotionWrapper delay={800}>
           <div className="text-center mt-12">
-            <a href="#contact" className="btn-primary">
+            <Link to="#contact" className="btn-primary">
               View All Destinations
-            </a>
+            </Link>
           </div>
         </MotionWrapper>
       </div>
