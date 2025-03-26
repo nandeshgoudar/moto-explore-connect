@@ -1,4 +1,3 @@
-
 import { MapPin } from "lucide-react";
 import MotionWrapper from "./MotionWrapper";
 import { Link } from "react-router-dom";
@@ -19,7 +18,7 @@ const DestinationsSection = () => {
       description: "Experience the iconic Pacific Coast Highway with spectacular ocean views.",
       image: "https://images.unsplash.com/photo-1465379944081-7f47de8d74ac",
       tags: ["Coastal", "Relaxed", "Intermediate"],
-      link: "#contact"
+      link: "/coastal-expedition"
     },
     {
       title: "Desert Odyssey",
@@ -27,7 +26,7 @@ const DestinationsSection = () => {
       description: "Journey through the mesmerizing landscapes of Morocco's deserts and ancient cities.",
       image: "https://images.unsplash.com/photo-1482881497185-d4a9ddbe4151",
       tags: ["Desert", "Cultural", "Challenging"],
-      link: "#contact"
+      link: "/desert-odyssey"
     }
   ];
 
