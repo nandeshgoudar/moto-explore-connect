@@ -1,0 +1,57 @@
+
+import { ArrowDown } from "lucide-react";
+import MotionWrapper from "./MotionWrapper";
+
+const Hero = () => {
+  return (
+    <section 
+      id="home" 
+      className="relative min-h-screen flex items-center pt-20 bg-hero-pattern bg-cover bg-center"
+    >
+      <div className="absolute inset-0 bg-gradient-to-b from-motoSlate/60 to-motoSlate/30"></div>
+      
+      <div className="container-custom relative z-10 py-20 md:py-32">
+        <div className="max-w-2xl">
+          <MotionWrapper delay={300}>
+            <span className="bg-motoBlue text-white px-4 py-1 rounded-full text-sm font-medium inline-block mb-6">
+              Explore, Ride, Connect
+            </span>
+          </MotionWrapper>
+          
+          <MotionWrapper delay={600}>
+            <h1 className="text-white mb-6">
+              Discover the World on Two Wheels
+            </h1>
+          </MotionWrapper>
+          
+          <MotionWrapper delay={900}>
+            <p className="text-white/90 text-lg md:text-xl mb-8 max-w-xl">
+              Experience breathtaking landscapes, forge meaningful connections, and create unforgettable memories on our guided motorcycle adventures.
+            </p>
+          </MotionWrapper>
+          
+          <MotionWrapper delay={1200}>
+            <div className="flex flex-wrap gap-4">
+              <a href="#destinations" className="btn-primary">
+                Explore Destinations
+              </a>
+              <a href="#about" className="btn-outline border-white text-white hover:bg-white/20">
+                Learn More
+              </a>
+            </div>
+          </MotionWrapper>
+        </div>
+      </div>
+      
+      <a 
+        href="#about" 
+        className="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-white hover:text-motoBlue transition-colors duration-300 animate-bounce"
+        aria-label="Scroll down"
+      >
+        <ArrowDown size={32} />
+      </a>
+    </section>
+  );
+};
+
+export default Hero;
