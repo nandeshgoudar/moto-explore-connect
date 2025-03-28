@@ -19,7 +19,7 @@ const Hero = () => {
                 alt="Peregrine Adventures" 
                 className="h-16"
               />
-              <span className="bg-motoAccent text-white px-4 py-1 rounded-full text-sm font-medium inline-block">
+              <span className="bg-motoBlue text-white px-4 py-1 rounded-full text-sm font-medium inline-block">
                 Explore, Ride, Connect
               </span>
             </div>
@@ -52,7 +52,7 @@ const Hero = () => {
       
       <a 
         href="#about" 
-        className="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-white hover:text-motoAccent transition-colors duration-300 animate-bounce"
+        className="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-white hover:text-motoBlue transition-colors duration-300 animate-bounce"
         aria-label="Scroll down"
       >
         <ArrowDown size={32} />

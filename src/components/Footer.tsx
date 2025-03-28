@@ -24,7 +24,7 @@ const Footer = () => {
                   className="h-12"
                 />
                 <span className="text-xl font-display font-bold text-white">
-                  Peregrine<span className="text-motoAccent">Adventures</span>
+                  Peregrine<span className="text-motoBlue">Adventures</span>
                 </span>
               </a>
             </div>
@@ -37,27 +37,27 @@ const Footer = () => {
             <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-3">
               <li>
-                <a href="#home" className="text-white/70 hover:text-motoAccent transition-colors">
+                <a href="#home" className="text-white/70 hover:text-motoBlue transition-colors">
                   Home
                 </a>
               </li>
               <li>
-                <a href="#about" className="text-white/70 hover:text-motoAccent transition-colors">
+                <a href="#about" className="text-white/70 hover:text-motoBlue transition-colors">
                   About
                 </a>
               </li>
               <li>
-                <a href="#destinations" className="text-white/70 hover:text-motoAccent transition-colors">
+                <a href="#destinations" className="text-white/70 hover:text-motoBlue transition-colors">
                   Destinations
                 </a>
               </li>
               <li>
-                <a href="#community" className="text-white/70 hover:text-motoAccent transition-colors">
+                <a href="#community" className="text-white/70 hover:text-motoBlue transition-colors">
                   Community
                 </a>
               </li>
               <li>
-                <a href="#contact" className="text-white/70 hover:text-motoAccent transition-colors">
+                <a href="#contact" className="text-white/70 hover:text-motoBlue transition-colors">
                   Contact
                 </a>
               </li>
@@ -68,12 +68,12 @@ const Footer = () => {
             <h4 className="text-lg font-semibold mb-4">Popular Trips</h4>
             <ul className="space-y-3">
               <li>
-                <a href="/mae-hong-son-loop" className="text-white/70 hover:text-motoAccent transition-colors">
+                <a href="/mae-hong-son-loop" className="text-white/70 hover:text-motoBlue transition-colors">
                   Mae Hong Son Loop
                 </a>
               </li>
               <li>
-                <a href="/golden-triangle" className="text-white/70 hover:text-motoAccent transition-colors">
+                <a href="/golden-triangle" className="text-white/70 hover:text-motoBlue transition-colors">
                   Golden Triangle
                 </a>
               </li>
@@ -89,11 +89,11 @@ const Footer = () => {
               <input
                 type="email"
                 placeholder="Your email"
-                className="bg-white/10 text-white rounded-l-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-motoAccent flex-grow"
+                className="bg-white/10 text-white rounded-l-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-motoBlue flex-grow"
               />
               <button
                 type="submit"
-                className="bg-motoAccent text-white px-4 py-2 rounded-r-md hover:bg-motoAccent/90 transition-colors"
+                className="bg-motoBlue text-white px-4 py-2 rounded-r-md hover:bg-motoBlue/90 transition-colors"
               >
                 Subscribe
               </button>
@@ -114,7 +114,7 @@ const Footer = () => {
             </a>
             <button
               onClick={scrollToTop}
-              className="p-3 bg-motoAccent/20 rounded-full text-motoAccent hover:bg-motoAccent hover:text-white transition-colors"
+              className="p-3 bg-motoBlue/20 rounded-full text-motoBlue hover:bg-motoBlue hover:text-white transition-colors"
               aria-label="Scroll to top"
             >
               <ArrowUp size={16} />

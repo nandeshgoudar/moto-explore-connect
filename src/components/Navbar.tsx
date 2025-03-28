@@ -54,7 +54,7 @@ const Navbar = () => {
               className="h-12"
             />
             <span className="text-xl font-display font-bold text-foreground">
-              Peregrine<span className="text-motoAccent">Adventures</span>
+              Peregrine<span className="text-motoBlue">Adventures</span>
             </span>
           </a>
 
@@ -65,7 +65,7 @@ const Navbar = () => {
                 <a
                   key={link.title}
                   href={link.href}
-                  className="text-foreground hover:text-motoAccent transition-colors font-medium relative after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-0.5 after:-bottom-1 after:left-0 after:bg-motoAccent after:origin-bottom-right after:transition-transform after:duration-300 hover:after:scale-x-100 hover:after:origin-bottom-left"
+                  className="text-foreground hover:text-motoBlue transition-colors font-medium relative after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-0.5 after:-bottom-1 after:left-0 after:bg-motoBlue after:origin-bottom-right after:transition-transform after:duration-300 hover:after:scale-x-100 hover:after:origin-bottom-left"
                 >
                   {link.title}
                 </a>
@@ -78,7 +78,7 @@ const Navbar = () => {
 
           {/* Mobile Menu Toggle */}
           <button
-            className="md:hidden text-foreground hover:text-motoAccent transition-colors"
+            className="md:hidden text-foreground hover:text-motoBlue transition-colors"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle Menu"
           >
@@ -98,7 +98,7 @@ const Navbar = () => {
             <a
               key={link.title}
               href={link.href}
-              className="text-foreground hover:text-motoAccent transition-colors text-lg font-medium py-2"
+              className="text-foreground hover:text-motoBlue transition-colors text-lg font-medium py-2"
               onClick={handleNavLinkClick}
             >
               {link.title}
