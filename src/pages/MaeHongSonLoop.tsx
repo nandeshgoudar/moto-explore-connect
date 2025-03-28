@@ -1,4 +1,3 @@
-
 import { Bike, Calendar, Mountain, MapPin, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -55,7 +54,7 @@ const MaeHongSonLoop = () => {
     {
       day: "Day 4",
       title: "Pai to Chiang Mai",
-      description: "Complete the loop back to Chiang Mai, riding through 762 curves and mountain passes, with a final celebratory dinner in Chiang Mai."
+      description: "Complete the loop back to Chiang Mai, riding through 762 curves and mountain passes, with a final celebration in Chiang Mai."
     }
   ];
 
@@ -91,7 +90,7 @@ const MaeHongSonLoop = () => {
         <div className="absolute inset-0 bg-gradient-to-b from-motoSlate/70 to-motoSlate/30 z-10"></div>
         <div 
           className="absolute inset-0 bg-cover bg-center" 
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1482938289607-e9573fc25ebb')" }}
+          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1528181304800-259b08848526')" }}
         ></div>
         <div className="container-custom relative z-20 text-white">
           <MotionWrapper direction="up">
@@ -138,7 +137,7 @@ const MaeHongSonLoop = () => {
                   </li>
                   <li className="flex items-start">
                     <span className="bg-motoLight text-motoBlue p-1 rounded-full mr-3 mt-1">✓</span>
-                    <span>Welcome and farewell dinners included</span>
+                    <span>Welcome dinner included</span>
                   </li>
                 </ul>
               </div>
@@ -147,7 +146,7 @@ const MaeHongSonLoop = () => {
             <MotionWrapper direction="right" delay={300}>
               <div className="rounded-xl overflow-hidden shadow-lg h-full">
                 <img 
-                  src="https://images.unsplash.com/photo-1482938289607-e9573fc25ebb" 
+                  src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86" 
                   alt="Mae Hong Son Loop" 
                   className="w-full h-[400px] object-cover"
                 />
@@ -259,30 +258,30 @@ const MaeHongSonLoop = () => {
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
                       <img 
-                        src="https://images.unsplash.com/photo-1482938289607-e9573fc25ebb" 
-                        alt="Mae Hong Son mountains" 
-                        className="w-full h-[400px] object-cover"
-                      />
-                    </div>
-                  </div>
-                </CarouselItem>
-                <CarouselItem>
-                  <div className="p-1">
-                    <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="https://images.unsplash.com/photo-1531256379416-9f000e90aacc" 
-                        alt="Thai temple" 
-                        className="w-full h-[400px] object-cover"
-                      />
-                    </div>
-                  </div>
-                </CarouselItem>
-                <CarouselItem>
-                  <div className="p-1">
-                    <div className="overflow-hidden rounded-xl">
-                      <img 
                         src="https://images.unsplash.com/photo-1528181304800-259b08848526" 
                         alt="Mountain road curves" 
+                        className="w-full h-[400px] object-cover"
+                      />
+                    </div>
+                  </div>
+                </CarouselItem>
+                <CarouselItem>
+                  <div className="p-1">
+                    <div className="overflow-hidden rounded-xl">
+                      <img 
+                        src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9" 
+                        alt="Pine forests of Northern Thailand" 
+                        className="w-full h-[400px] object-cover"
+                      />
+                    </div>
+                  </div>
+                </CarouselItem>
+                <CarouselItem>
+                  <div className="p-1">
+                    <div className="overflow-hidden rounded-xl">
+                      <img 
+                        src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86" 
+                        alt="Scenic mountain views" 
                         className="w-full h-[400px] object-cover"
                       />
                     </div>

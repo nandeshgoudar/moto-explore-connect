@@ -39,13 +39,13 @@ const GoldenTriangle = () => {
   const itinerary = [
     {
       day: "Day 1",
-      title: "Chiang Rai to Mae Sai",
-      description: "Begin your journey from Chiang Rai, visiting the White Temple before riding to Mae Sai on the Myanmar border. Explore local markets and enjoy authentic northern Thai cuisine."
+      title: "Chiang Mai to Mae Sai",
+      description: "Begin your journey from Chiang Mai, visiting the White Temple before riding to Mae Sai on the Myanmar border. Explore local markets and enjoy authentic northern Thai cuisine."
     },
     {
       day: "Day 2",
-      title: "Golden Triangle and Return to Chiang Rai",
-      description: "Ride to the actual Golden Triangle point where the three countries meet. Visit the Opium Museum, take a short boat ride on the Mekong River, and return to Chiang Rai with stops at hill tribe villages along the way."
+      title: "Golden Triangle and Return to Chiang Mai",
+      description: "Ride to the actual Golden Triangle point where the three countries meet. Visit the Opium Museum, take a short boat ride on the Mekong River, and return to Chiang Mai with stops at hill tribe villages along the way."
     }
   ];
 
@@ -85,7 +85,7 @@ const GoldenTriangle = () => {
             <MotionWrapper direction="left" delay={200}>
               <div>
                 <p className="text-lg mb-6">
-                  Our 2-day Golden Triangle adventure takes you to the historic meeting point of Thailand, Laos, and Myanmar, offering a perfect blend of cultural experiences and scenic riding.
+                  Our 2-day Golden Triangle adventure takes you from Chiang Mai to the historic meeting point of Thailand, Laos, and Myanmar, offering a perfect blend of cultural experiences and scenic riding.
                 </p>
                 <p className="text-lg mb-6">
                   This compact but comprehensive trip allows you to experience the unique heritage of the Golden Triangle region, its fascinating history, and the diverse cultures that call it home.
@@ -251,8 +251,8 @@ const GoldenTriangle = () => {
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 <div>
                   <p className="font-medium mb-1">Price:</p>
-                  <p className="text-2xl font-bold text-motoBlue">₹25,000 per rider</p>
-                  <p className="text-sm text-motoGray mt-1">₹12,000 passenger/pillion</p>
+                  <p className="text-2xl font-bold text-motoBlue">₹40,000 per rider</p>
+                  <p className="text-sm text-motoGray mt-1">₹20,000 passenger/pillion</p>
                 </div>
                 <div>
                   <p className="font-medium mb-1">Duration:</p>

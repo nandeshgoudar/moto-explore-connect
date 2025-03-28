@@ -9,7 +9,7 @@ const DestinationsSection = () => {
       title: "Mae Hong Son Loop",
       location: "Northern Thailand",
       description: "Experience the legendary 600km mountain route with 1,864 curves through Thailand's northern mountains and valleys.",
-      image: "https://images.unsplash.com/photo-1482938289607-e9573fc25ebb",
+      image: "https://images.unsplash.com/photo-1528181304800-259b08848526",
       tags: ["Mountain", "Scenic", "4 Days"],
       link: "/mae-hong-son-loop",
       price: "₹70,000"
@@ -21,7 +21,7 @@ const DestinationsSection = () => {
       image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e",
       tags: ["Cultural", "Relaxed", "2 Days"],
       link: "/golden-triangle",
-      price: "₹25,000"
+      price: "₹40,000"
     }
   ];
 
