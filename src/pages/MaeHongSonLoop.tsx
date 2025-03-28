@@ -39,23 +39,46 @@ const MaeHongSonLoop = () => {
   const itinerary = [
     {
       day: "Day 1",
-      title: "Chiang Mai to Pai",
-      description: "Begin your journey through 762 curves as you climb from Chiang Mai to the artistic mountain town of Pai."
+      title: "Chiang Mai to Mae Sariang through Doi Inthanon",
+      description: "Begin your journey through Thailand's highest peak Doi Inthanon, enjoying stunning mountain scenery and waterfalls before reaching Mae Sariang."
     },
     {
       day: "Day 2",
-      title: "Pai to Mae Hong Son",
-      description: "Continue west through stunning mountain scenery, traditional villages, and hidden hot springs to Mae Hong Son."
+      title: "Mae Sariang to Pai",
+      description: "Ride through dense forests, mountain streams, and traditional villages as you navigate the winding roads from Mae Sariang to the artistic mountain town of Pai."
     },
     {
       day: "Day 3",
-      title: "Mae Hong Son to Mae Sariang",
-      description: "Ride south along the Myanmar border through pristine forests and Karen hill tribe villages to Mae Sariang."
+      title: "Rest Day in Pai",
+      description: "Enjoy a full day exploring the laid-back town of Pai. Visit hot springs, waterfalls, canyons, and immerse yourself in the town's artistic atmosphere."
     },
     {
       day: "Day 4",
-      title: "Mae Sariang to Chiang Mai",
-      description: "Complete the loop back to Chiang Mai, traversing mountain passes and enjoying a final celebratory dinner."
+      title: "Pai to Chiang Mai",
+      description: "Complete the loop back to Chiang Mai, riding through 762 curves and mountain passes, with a final celebratory dinner in Chiang Mai."
+    }
+  ];
+
+  const inclusions = [
+    {
+      title: "Motorcycle Rental",
+      description: "Your choice of well-maintained Honda CB500X, Royal Enfield Himalayan, or Kawasaki Versys 650 motorcycle for the entire trip.",
+      icon: <Bike className="text-motoBlue w-6 h-6" />
+    },
+    {
+      title: "Fuel",
+      description: "All fuel costs covered throughout the journey, so you can focus on enjoying the ride without worrying about expenses.",
+      icon: <MapPin className="text-motoBlue w-6 h-6" />
+    },
+    {
+      title: "Accommodation",
+      description: "3 nights in carefully selected boutique hotels and traditional Thai lodges, including breakfast.",
+      icon: <Users className="text-motoBlue w-6 h-6" />
+    },
+    {
+      title: "Attraction Fees",
+      description: "Entry fees to national parks, viewpoints, and cultural attractions along the route are all included.",
+      icon: <Calendar className="text-motoBlue w-6 h-6" />
     }
   ];
 
@@ -162,8 +185,39 @@ const MaeHongSonLoop = () => {
         </div>
       </section>
 
+      {/* Inclusions Section */}
+      <section className="py-20 bg-white" id="inclusions">
+        <div className="container-custom">
+          <MotionWrapper>
+            <div className="text-center mb-16">
+              <span className="text-motoBlue font-medium">What's Included</span>
+              <h2 className="mt-2 mb-6">Trip Inclusions</h2>
+              <p className="text-motoGray text-lg max-w-3xl mx-auto">
+                Your adventure package has been carefully designed to include everything you need for an unforgettable journey.
+              </p>
+            </div>
+          </MotionWrapper>
+          
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {inclusions.map((inclusion, index) => (
+              <MotionWrapper key={inclusion.title} delay={index * 100} direction="up">
+                <Card className="h-full hover:shadow-md transition-shadow">
+                  <CardContent className="p-6">
+                    <div className="mb-4 bg-motoLight inline-block p-3 rounded-lg">
+                      {inclusion.icon}
+                    </div>
+                    <h3 className="text-xl font-semibold mb-3">{inclusion.title}</h3>
+                    <p className="text-motoGray">{inclusion.description}</p>
+                  </CardContent>
+                </Card>
+              </MotionWrapper>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Itinerary Section */}
-      <section className="py-20 bg-white" id="itinerary">
+      <section className="py-20 bg-motoLight" id="itinerary">
         <div className="container-custom">
           <MotionWrapper>
             <div className="text-center mb-16">
@@ -189,7 +243,7 @@ const MaeHongSonLoop = () => {
       </section>
 
       {/* Gallery Section */}
-      <section className="py-20 bg-motoLight">
+      <section className="py-20 bg-white">
         <div className="container-custom">
           <MotionWrapper>
             <div className="text-center mb-16">
@@ -243,7 +297,7 @@ const MaeHongSonLoop = () => {
       </section>
 
       {/* Booking Section */}
-      <section className="py-20 bg-white" id="booking">
+      <section className="py-20 bg-motoLight" id="booking">
         <div className="container-custom">
           <MotionWrapper>
             <div className="text-center mb-16">
@@ -255,14 +309,14 @@ const MaeHongSonLoop = () => {
             </div>
           </MotionWrapper>
           
-          <div className="max-w-2xl mx-auto bg-motoLight p-8 rounded-xl shadow-md">
+          <div className="max-w-2xl mx-auto bg-white p-8 rounded-xl shadow-md">
             <MotionWrapper>
               <h3 className="text-xl font-semibold mb-6">Trip Details</h3>
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 <div>
                   <p className="font-medium mb-1">Price:</p>
-                  <p className="text-2xl font-bold text-motoBlue">₹45,000 per rider</p>
-                  <p className="text-sm text-motoGray mt-1">₹20,000 passenger/pillion</p>
+                  <p className="text-2xl font-bold text-motoBlue">₹70,000 per rider</p>
+                  <p className="text-sm text-motoGray mt-1">₹30,000 passenger/pillion</p>
                 </div>
                 <div>
                   <p className="font-medium mb-1">Duration:</p>
@@ -280,15 +334,15 @@ const MaeHongSonLoop = () => {
               
               <h3 className="text-xl font-semibold mb-4">Upcoming Dates</h3>
               <div className="space-y-4 mb-8">
-                <div className="bg-white p-4 rounded-lg flex justify-between items-center">
+                <div className="bg-motoLight p-4 rounded-lg flex justify-between items-center">
                   <span>November 10-13, 2024</span>
                   <span className="text-motoBlue font-medium">4 spots left</span>
                 </div>
-                <div className="bg-white p-4 rounded-lg flex justify-between items-center">
+                <div className="bg-motoLight p-4 rounded-lg flex justify-between items-center">
                   <span>December 15-18, 2024</span>
                   <span className="text-motoBlue font-medium">6 spots left</span>
                 </div>
-                <div className="bg-white p-4 rounded-lg flex justify-between items-center">
+                <div className="bg-motoLight p-4 rounded-lg flex justify-between items-center">
                   <span>January 5-8, 2025</span>
                   <span className="text-motoBlue font-medium">8 spots left</span>
                 </div>

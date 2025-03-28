@@ -12,7 +12,7 @@ const DestinationsSection = () => {
       image: "https://images.unsplash.com/photo-1482938289607-e9573fc25ebb",
       tags: ["Mountain", "Scenic", "4 Days"],
       link: "/mae-hong-son-loop",
-      price: "₹45,000"
+      price: "₹70,000"
     },
     {
       title: "Golden Triangle",
