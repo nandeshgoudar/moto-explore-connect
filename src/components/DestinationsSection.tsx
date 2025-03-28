@@ -11,7 +11,7 @@ const DestinationsSection = () => {
       description: "Experience the legendary 600km mountain route with 1,864 curves through Thailand's northern mountains and valleys.",
       image: "https://images.unsplash.com/photo-1482938289607-e9573fc25ebb",
       tags: ["Mountain", "Scenic", "4 Days"],
-      link: "/alps-ride",
+      link: "/mae-hong-son-loop",
       price: "₹45,000"
     },
     {
@@ -20,7 +20,7 @@ const DestinationsSection = () => {
       description: "Explore the famous Golden Triangle where Thailand, Laos, and Myanmar meet in this cultural and scenic adventure.",
       image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e",
       tags: ["Cultural", "Relaxed", "2 Days"],
-      link: "/coastal-expedition",
+      link: "/golden-triangle",
       price: "₹25,000"
     },
     {
