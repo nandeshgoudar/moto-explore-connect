@@ -1,4 +1,3 @@
-
 import { ArrowUp } from "lucide-react";
 
 const Footer = () => {
@@ -63,28 +62,13 @@ const Footer = () => {
             <h4 className="text-lg font-semibold mb-4">Popular Trips</h4>
             <ul className="space-y-3">
               <li>
-                <a href="#destinations" className="text-white/70 hover:text-motoBlue transition-colors">
-                  Alpine Adventure
+                <a href="/mae-hong-son-loop" className="text-white/70 hover:text-motoBlue transition-colors">
+                  Mae Hong Son Loop
                 </a>
               </li>
               <li>
-                <a href="#destinations" className="text-white/70 hover:text-motoBlue transition-colors">
-                  Coastal Expedition
-                </a>
-              </li>
-              <li>
-                <a href="#destinations" className="text-white/70 hover:text-motoBlue transition-colors">
-                  Desert Odyssey
-                </a>
-              </li>
-              <li>
-                <a href="#destinations" className="text-white/70 hover:text-motoBlue transition-colors">
-                  Jungle Explorer
-                </a>
-              </li>
-              <li>
-                <a href="#destinations" className="text-white/70 hover:text-motoBlue transition-colors">
-                  Mountain Pass Tour
+                <a href="/golden-triangle" className="text-white/70 hover:text-motoBlue transition-colors">
+                  Golden Triangle
                 </a>
               </li>
             </ul>
