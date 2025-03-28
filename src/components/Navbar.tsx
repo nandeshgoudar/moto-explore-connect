@@ -48,8 +48,13 @@ const Navbar = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <a href="#home" className="flex items-center space-x-2">
-            <span className="text-2xl font-display font-bold text-foreground">
-              Moto<span className="text-motoBlue">Explore</span>
+            <img 
+              src="/lovable-uploads/eefc641b-d11d-4f2a-a150-c57ca43a00cd.png" 
+              alt="Peregrine Adventures" 
+              className="h-12"
+            />
+            <span className="text-xl font-display font-bold text-foreground">
+              Peregrine<span className="text-motoBlue">Adventures</span>
             </span>
           </a>
 

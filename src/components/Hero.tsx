@@ -13,9 +13,16 @@ const Hero = () => {
       <div className="container-custom relative z-10 py-20 md:py-32">
         <div className="max-w-2xl">
           <MotionWrapper delay={300}>
-            <span className="bg-motoBlue text-white px-4 py-1 rounded-full text-sm font-medium inline-block mb-6">
-              Explore, Ride, Connect
-            </span>
+            <div className="flex items-center gap-4 mb-6">
+              <img 
+                src="/lovable-uploads/eefc641b-d11d-4f2a-a150-c57ca43a00cd.png" 
+                alt="Peregrine Adventures" 
+                className="h-16"
+              />
+              <span className="bg-motoBlue text-white px-4 py-1 rounded-full text-sm font-medium inline-block">
+                Explore, Ride, Connect
+              </span>
+            </div>
           </MotionWrapper>
           
           <MotionWrapper delay={600}>
