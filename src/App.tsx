@@ -5,9 +5,8 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
-import AlpsRide from "./pages/AlpsRide";
-import CoastalExpedition from "./pages/CoastalExpedition";
-import DesertOdyssey from "./pages/DesertOdyssey";
+import MaeHongSonLoop from "./pages/MaeHongSonLoop";
+import GoldenTriangle from "./pages/GoldenTriangle";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -20,9 +19,8 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
-          <Route path="/mae-hong-son-loop" element={<AlpsRide />} />
-          <Route path="/golden-triangle" element={<CoastalExpedition />} />
-          <Route path="/desert-odyssey" element={<DesertOdyssey />} />
+          <Route path="/mae-hong-son-loop" element={<MaeHongSonLoop />} />
+          <Route path="/golden-triangle" element={<GoldenTriangle />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

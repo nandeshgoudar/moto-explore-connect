@@ -22,15 +22,6 @@ const DestinationsSection = () => {
       tags: ["Cultural", "Relaxed", "2 Days"],
       link: "/golden-triangle",
       price: "₹25,000"
-    },
-    {
-      title: "Desert Odyssey",
-      location: "Morocco",
-      description: "Journey through the mesmerizing landscapes of Morocco's deserts and ancient cities.",
-      image: "https://images.unsplash.com/photo-1482881497185-d4a9ddbe4151",
-      tags: ["Desert", "Cultural", "Challenging"],
-      link: "/desert-odyssey",
-      price: "₹65,000"
     }
   ];
 
