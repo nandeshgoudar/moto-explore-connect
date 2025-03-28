@@ -1,4 +1,3 @@
-
 import { ArrowUp } from "lucide-react";
 
 const Footer = () => {
@@ -29,7 +28,7 @@ const Footer = () => {
               </a>
             </div>
             <p className="text-white/70 mb-6">
-              Connecting riders with breathtaking destinations and like-minded adventurers since 2010.
+              Connecting riders with breathtaking destinations and like-minded adventurers since 2025.
             </p>
           </div>
           
@@ -93,7 +92,7 @@ const Footer = () => {
               />
               <button
                 type="submit"
-                className="bg-motoBlue text-white px-4 py-2 rounded-r-md hover:bg-motoBlue/90 transition-colors"
+                className="bg-motoBlue text-white px-4 py-2 rounded-r-md hover:bg-motoBlue hover:text-white transition-colors"
               >
                 Subscribe
               </button>
