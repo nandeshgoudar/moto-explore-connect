@@ -52,7 +52,7 @@ const AboutSection = () => {
 
           <MotionWrapper direction="right" delay={400}>
             <div className="space-y-6">
-              <h3>Crafting Unforgettable Motorcycle Adventures Since 2010</h3>
+              <h3>Crafting Unforgettable Motorcycle Adventures Since 2025</h3>
               <p className="text-motoGray">
                 We started with a simple idea: to share our love of motorcycle travel with others. Today, we organize both private and group trips to breathtaking destinations worldwide, creating experiences that balance adventure, comfort, and authentic cultural immersion.
               </p>
