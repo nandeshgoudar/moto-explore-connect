@@ -20,8 +20,8 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
-          <Route path="/alps-ride" element={<AlpsRide />} />
-          <Route path="/coastal-expedition" element={<CoastalExpedition />} />
+          <Route path="/mae-hong-son-loop" element={<AlpsRide />} />
+          <Route path="/golden-triangle" element={<CoastalExpedition />} />
           <Route path="/desert-odyssey" element={<DesertOdyssey />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

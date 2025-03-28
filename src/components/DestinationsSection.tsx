@@ -1,3 +1,4 @@
+
 import { MapPin } from "lucide-react";
 import MotionWrapper from "./MotionWrapper";
 import { Link } from "react-router-dom";
@@ -5,20 +6,22 @@ import { Link } from "react-router-dom";
 const DestinationsSection = () => {
   const destinations = [
     {
-      title: "Alpine Adventure",
-      location: "Swiss Alps",
-      description: "Conquer winding mountain passes and breathtaking vistas across the Swiss Alps.",
-      image: "https://images.unsplash.com/photo-1472396961693-142e6e269027",
-      tags: ["Mountain", "Scenic", "Advanced"],
-      link: "/alps-ride"
+      title: "Mae Hong Son Loop",
+      location: "Northern Thailand",
+      description: "Experience the legendary 600km mountain route with 1,864 curves through Thailand's northern mountains and valleys.",
+      image: "https://images.unsplash.com/photo-1482938289607-e9573fc25ebb",
+      tags: ["Mountain", "Scenic", "4 Days"],
+      link: "/alps-ride",
+      price: "₹45,000"
     },
     {
-      title: "Coastal Expedition",
-      location: "Pacific Coast Highway",
-      description: "Experience the iconic Pacific Coast Highway with spectacular ocean views.",
-      image: "https://images.unsplash.com/photo-1465379944081-7f47de8d74ac",
-      tags: ["Coastal", "Relaxed", "Intermediate"],
-      link: "/coastal-expedition"
+      title: "Golden Triangle",
+      location: "Thailand",
+      description: "Explore the famous Golden Triangle where Thailand, Laos, and Myanmar meet in this cultural and scenic adventure.",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e",
+      tags: ["Cultural", "Relaxed", "2 Days"],
+      link: "/coastal-expedition",
+      price: "₹25,000"
     },
     {
       title: "Desert Odyssey",
@@ -26,7 +29,8 @@ const DestinationsSection = () => {
       description: "Journey through the mesmerizing landscapes of Morocco's deserts and ancient cities.",
       image: "https://images.unsplash.com/photo-1482881497185-d4a9ddbe4151",
       tags: ["Desert", "Cultural", "Challenging"],
-      link: "/desert-odyssey"
+      link: "/desert-odyssey",
+      price: "₹65,000"
     }
   ];
 
@@ -73,12 +77,15 @@ const DestinationsSection = () => {
                       </span>
                     ))}
                   </div>
-                  <Link
-                    to={destination.link}
-                    className="inline-block mt-2 text-motoBlue hover:text-motoBlue/80 font-medium transition-colors"
-                  >
-                    Learn more →
-                  </Link>
+                  <div className="flex justify-between items-center">
+                    <span className="font-bold text-lg text-motoBlue">{destination.price}</span>
+                    <Link
+                      to={destination.link}
+                      className="inline-block text-motoBlue hover:text-motoBlue/80 font-medium transition-colors"
+                    >
+                      Learn more →
+                    </Link>
+                  </div>
                 </div>
               </div>
             </MotionWrapper>
