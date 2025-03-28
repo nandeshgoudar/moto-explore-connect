@@ -49,12 +49,12 @@ const Navbar = () => {
           {/* Logo */}
           <a href="#home" className="flex items-center space-x-2">
             <img 
-              src="/lovable-uploads/eefc641b-d11d-4f2a-a150-c57ca43a00cd.png" 
+              src="/lovable-uploads/860be3ac-0696-4f45-9f2c-e0b4ee4a3753.png" 
               alt="Peregrine Adventures" 
               className="h-12"
             />
             <span className="text-xl font-display font-bold text-foreground">
-              Peregrine<span className="text-motoBlue">Adventures</span>
+              Peregrine<span className="text-motoAccent">Adventures</span>
             </span>
           </a>
 
@@ -65,20 +65,20 @@ const Navbar = () => {
                 <a
                   key={link.title}
                   href={link.href}
-                  className="text-foreground hover:text-motoBlue transition-colors font-medium relative after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-0.5 after:-bottom-1 after:left-0 after:bg-motoBlue after:origin-bottom-right after:transition-transform after:duration-300 hover:after:scale-x-100 hover:after:origin-bottom-left"
+                  className="text-foreground hover:text-motoAccent transition-colors font-medium relative after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-0.5 after:-bottom-1 after:left-0 after:bg-motoAccent after:origin-bottom-right after:transition-transform after:duration-300 hover:after:scale-x-100 hover:after:origin-bottom-left"
                 >
                   {link.title}
                 </a>
               ))}
             </div>
-            <a href="#contact" className="btn-primary">
+            <a href="#contact" className="btn-secondary">
               Book a Trip
             </a>
           </div>
 
           {/* Mobile Menu Toggle */}
           <button
-            className="md:hidden text-foreground hover:text-motoBlue transition-colors"
+            className="md:hidden text-foreground hover:text-motoAccent transition-colors"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle Menu"
           >
@@ -98,7 +98,7 @@ const Navbar = () => {
             <a
               key={link.title}
               href={link.href}
-              className="text-foreground hover:text-motoBlue transition-colors text-lg font-medium py-2"
+              className="text-foreground hover:text-motoAccent transition-colors text-lg font-medium py-2"
               onClick={handleNavLinkClick}
             >
               {link.title}
@@ -106,7 +106,7 @@ const Navbar = () => {
           ))}
           <a 
             href="#contact" 
-            className="btn-primary self-start"
+            className="btn-secondary self-start"
             onClick={handleNavLinkClick}
           >
             Book a Trip

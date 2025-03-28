@@ -15,11 +15,11 @@ const Hero = () => {
           <MotionWrapper delay={300}>
             <div className="flex items-center gap-4 mb-6">
               <img 
-                src="/lovable-uploads/eefc641b-d11d-4f2a-a150-c57ca43a00cd.png" 
+                src="/lovable-uploads/860be3ac-0696-4f45-9f2c-e0b4ee4a3753.png" 
                 alt="Peregrine Adventures" 
                 className="h-16"
               />
-              <span className="bg-motoBlue text-white px-4 py-1 rounded-full text-sm font-medium inline-block">
+              <span className="bg-motoAccent text-white px-4 py-1 rounded-full text-sm font-medium inline-block">
                 Explore, Ride, Connect
               </span>
             </div>
@@ -39,7 +39,7 @@ const Hero = () => {
           
           <MotionWrapper delay={1200}>
             <div className="flex flex-wrap gap-4">
-              <a href="#destinations" className="btn-primary">
+              <a href="#destinations" className="btn-secondary">
                 Explore Destinations
               </a>
               <a href="#about" className="btn-outline border-white text-white hover:bg-white/20">
@@ -52,7 +52,7 @@ const Hero = () => {
       
       <a 
         href="#about" 
-        className="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-white hover:text-motoBlue transition-colors duration-300 animate-bounce"
+        className="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-white hover:text-motoAccent transition-colors duration-300 animate-bounce"
         aria-label="Scroll down"
       >
         <ArrowDown size={32} />
