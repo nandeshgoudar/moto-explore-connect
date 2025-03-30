@@ -1,3 +1,4 @@
+
 import { Bike, Calendar, Mountain, MapPin, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -14,8 +15,8 @@ const MaeHongSonLoop = () => {
       icon: <Mountain className="text-motoBlue w-6 h-6" />
     },
     {
-      title: "Expert Thai Guides",
-      description: "Ride with local guides who know every scenic viewpoint and hidden gem along the route",
+      title: "Expert Guides",
+      description: "Ride with experienced guides who know every scenic viewpoint and hidden gem along the route",
       icon: <Bike className="text-motoBlue w-6 h-6" />
     },
     {
@@ -25,7 +26,7 @@ const MaeHongSonLoop = () => {
     },
     {
       title: "Authentic Accommodations",
-      description: "Stay in carefully selected boutique hotels and traditional Thai lodges",
+      description: "Stay in carefully selected boutique hotels and traditional lodges",
       icon: <MapPin className="text-motoBlue w-6 h-6" />
     },
     {
