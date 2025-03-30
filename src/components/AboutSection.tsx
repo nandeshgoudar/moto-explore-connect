@@ -54,8 +54,8 @@ const AboutSection = () => {
             <div className="relative">
               <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-xl">
                 <img 
-                  src="https://images.unsplash.com/photo-1482938289607-e9573fc25ebb" 
-                  alt="Motorcycle adventure through mountains" 
+                  src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86" 
+                  alt="Low angle photography of trees at daytime" 
                   className="w-full h-full object-cover"
                   loading="lazy" 
                 />
