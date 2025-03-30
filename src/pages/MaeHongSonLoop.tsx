@@ -1,7 +1,7 @@
-
 import { Bike, Calendar, Mountain, MapPin, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { Table, TableHeader, TableRow, TableHead, TableBody, TableCell } from "@/components/ui/table";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import MotionWrapper from "../components/MotionWrapper";
@@ -79,6 +79,33 @@ const MaeHongSonLoop = () => {
       title: "Attraction Fees",
       description: "Entry fees to national parks, viewpoints, and cultural attractions along the route are all included.",
       icon: <Calendar className="text-motoBlue w-6 h-6" />
+    }
+  ];
+
+  const motorcycles = [
+    {
+      name: "Honda CB500X",
+      type: "Adventure",
+      engineSize: "471cc",
+      experience: "Intermediate",
+      description: "A versatile adventure bike with comfortable ergonomics for long-distance touring and enough power for mountain roads.",
+      imageUrl: "https://images.unsplash.com/photo-1558981852-426c6c22a060"
+    },
+    {
+      name: "Royal Enfield Himalayan",
+      type: "Adventure",
+      engineSize: "411cc",
+      experience: "Beginner-Intermediate",
+      description: "A rugged and reliable adventure motorcycle designed for rough terrain with a comfortable upright riding position.",
+      imageUrl: "https://images.unsplash.com/photo-1558981403-c5f9c76abbab"
+    },
+    {
+      name: "Kawasaki Versys 650",
+      type: "Sport Touring",
+      engineSize: "649cc",
+      experience: "Intermediate-Advanced",
+      description: "A powerful sport-touring motorcycle offering excellent handling on twisty mountain roads with ample power for two-up riding.",
+      imageUrl: "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87"
     }
   ];
 
@@ -177,6 +204,61 @@ const MaeHongSonLoop = () => {
                     </div>
                     <h3 className="text-xl font-semibold mb-3">{highlight.title}</h3>
                     <p className="text-motoGray">{highlight.description}</p>
+                  </CardContent>
+                </Card>
+              </MotionWrapper>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Motorcycles Section */}
+      <section className="py-20 bg-white" id="motorcycles">
+        <div className="container-custom">
+          <MotionWrapper>
+            <div className="text-center mb-16">
+              <span className="text-motoBlue font-medium">Choose Your Ride</span>
+              <h2 className="mt-2 mb-6">Available Motorcycles</h2>
+              <p className="text-motoGray text-lg max-w-3xl mx-auto">
+                Select from our fleet of well-maintained motorcycles, each chosen for their reliability and suitability for the challenging mountain roads.
+              </p>
+            </div>
+          </MotionWrapper>
+          
+          <div className="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
+            {motorcycles.map((motorcycle, index) => (
+              <MotionWrapper key={motorcycle.name} delay={index * 100} direction="up">
+                <Card className="h-full hover:shadow-md transition-shadow overflow-hidden">
+                  <div className="h-48 overflow-hidden">
+                    <img 
+                      src={motorcycle.imageUrl} 
+                      alt={motorcycle.name} 
+                      className="w-full h-full object-cover transition-transform hover:scale-105 duration-500"
+                    />
+                  </div>
+                  <CardContent className="p-6">
+                    <h3 className="text-xl font-semibold mb-2">{motorcycle.name}</h3>
+                    
+                    <div className="mb-4">
+                      <Table>
+                        <TableBody>
+                          <TableRow>
+                            <TableCell className="py-2 px-0 font-medium">Type</TableCell>
+                            <TableCell className="py-2 px-0">{motorcycle.type}</TableCell>
+                          </TableRow>
+                          <TableRow>
+                            <TableCell className="py-2 px-0 font-medium">Engine</TableCell>
+                            <TableCell className="py-2 px-0">{motorcycle.engineSize}</TableCell>
+                          </TableRow>
+                          <TableRow>
+                            <TableCell className="py-2 px-0 font-medium">Experience</TableCell>
+                            <TableCell className="py-2 px-0">{motorcycle.experience}</TableCell>
+                          </TableRow>
+                        </TableBody>
+                      </Table>
+                    </div>
+                    
+                    <p className="text-motoGray">{motorcycle.description}</p>
                   </CardContent>
                 </Card>
               </MotionWrapper>
