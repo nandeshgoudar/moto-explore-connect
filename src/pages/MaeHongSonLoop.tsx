@@ -212,61 +212,6 @@ const MaeHongSonLoop = () => {
         </div>
       </section>
 
-      {/* Motorcycles Section */}
-      <section className="py-20 bg-white" id="motorcycles">
-        <div className="container-custom">
-          <MotionWrapper>
-            <div className="text-center mb-16">
-              <span className="text-motoBlue font-medium">Choose Your Ride</span>
-              <h2 className="mt-2 mb-6">Available Motorcycles</h2>
-              <p className="text-motoGray text-lg max-w-3xl mx-auto">
-                Select from our fleet of well-maintained motorcycles, each chosen for their reliability and suitability for the challenging mountain roads.
-              </p>
-            </div>
-          </MotionWrapper>
-          
-          <div className="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
-            {motorcycles.map((motorcycle, index) => (
-              <MotionWrapper key={motorcycle.name} delay={index * 100} direction="up">
-                <Card className="h-full hover:shadow-md transition-shadow overflow-hidden">
-                  <div className="h-48 overflow-hidden">
-                    <img 
-                      src={motorcycle.imageUrl} 
-                      alt={motorcycle.name} 
-                      className="w-full h-full object-cover transition-transform hover:scale-105 duration-500"
-                    />
-                  </div>
-                  <CardContent className="p-6">
-                    <h3 className="text-xl font-semibold mb-2">{motorcycle.name}</h3>
-                    
-                    <div className="mb-4">
-                      <Table>
-                        <TableBody>
-                          <TableRow>
-                            <TableCell className="py-2 px-0 font-medium">Type</TableCell>
-                            <TableCell className="py-2 px-0">{motorcycle.type}</TableCell>
-                          </TableRow>
-                          <TableRow>
-                            <TableCell className="py-2 px-0 font-medium">Engine</TableCell>
-                            <TableCell className="py-2 px-0">{motorcycle.engineSize}</TableCell>
-                          </TableRow>
-                          <TableRow>
-                            <TableCell className="py-2 px-0 font-medium">Experience</TableCell>
-                            <TableCell className="py-2 px-0">{motorcycle.experience}</TableCell>
-                          </TableRow>
-                        </TableBody>
-                      </Table>
-                    </div>
-                    
-                    <p className="text-motoGray">{motorcycle.description}</p>
-                  </CardContent>
-                </Card>
-              </MotionWrapper>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Inclusions Section */}
       <section className="py-20 bg-white" id="inclusions">
         <div className="container-custom">
@@ -375,6 +320,55 @@ const MaeHongSonLoop = () => {
               <CarouselNext className="right-2" />
             </Carousel>
           </MotionWrapper>
+        </div>
+      </section>
+
+      {/* Motorcycles Section */}
+      <section className="py-20 bg-motoLight" id="motorcycles">
+        <div className="container-custom">
+          <MotionWrapper>
+            <div className="text-center mb-16">
+              <span className="text-motoBlue font-medium">Choose Your Ride</span>
+              <h2 className="mt-2 mb-6">Available Motorcycles</h2>
+              <p className="text-motoGray text-lg max-w-3xl mx-auto">
+                Select from our fleet of well-maintained motorcycles, each chosen for their reliability and suitability for the challenging mountain roads.
+              </p>
+            </div>
+          </MotionWrapper>
+          
+          {motorcycles.map((motorcycle, index) => (
+            <MotionWrapper key={motorcycle.name} delay={index * 100}>
+              <div className="flex flex-col md:flex-row bg-white rounded-xl shadow-md overflow-hidden mb-8 transition-transform hover:-translate-y-1 hover:shadow-lg duration-300">
+                <div className="md:w-1/3 h-64 md:h-auto">
+                  <img 
+                    src={motorcycle.imageUrl} 
+                    alt={motorcycle.name} 
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="md:w-2/3 p-6 flex flex-col justify-between">
+                  <div>
+                    <h3 className="text-2xl font-bold text-motoSlate mb-2">{motorcycle.name}</h3>
+                    <div className="flex flex-wrap gap-4 mb-4">
+                      <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-motoLight text-motoBlue">
+                        {motorcycle.type}
+                      </span>
+                      <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-motoLight text-motoBlue">
+                        {motorcycle.engineSize}
+                      </span>
+                      <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-motoLight text-motoBlue">
+                        {motorcycle.experience}
+                      </span>
+                    </div>
+                    <p className="text-motoGray mb-6">{motorcycle.description}</p>
+                  </div>
+                  <Button variant="outline" className="self-start">
+                    Select This Bike
+                  </Button>
+                </div>
+              </div>
+            </MotionWrapper>
+          ))}
         </div>
       </section>
 
