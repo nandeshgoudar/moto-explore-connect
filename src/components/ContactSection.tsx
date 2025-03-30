@@ -7,17 +7,17 @@ const ContactSection = () => {
     {
       icon: <MapPin className="w-6 h-6 text-motoBlue" />,
       title: "Location",
-      details: "123 Adventure Road, Motorcycle Haven, CA 94103"
+      details: "Maharashtra, India"
     },
     {
       icon: <Mail className="w-6 h-6 text-motoBlue" />,
       title: "Email",
-      details: "info@motoexplore.com"
+      details: "akshajbhagat1@gmail.com"
     },
     {
       icon: <Phone className="w-6 h-6 text-motoBlue" />,
       title: "Phone",
-      details: "+1 (555) 123-4567"
+      details: "+91 7063064213"
     }
   ];
 
