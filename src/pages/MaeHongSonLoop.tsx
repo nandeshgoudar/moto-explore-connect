@@ -1,4 +1,3 @@
-
 import { Bike, Calendar, Mountain, MapPin, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -83,43 +82,42 @@ const MaeHongSonLoop = () => {
     }
   ];
 
-  // Updated motorcycles list
   const motorcycles = [
     {
       name: "Royal Enfield Classic 350cc",
-      imageUrl: "https://images.unsplash.com/photo-1558981403-c5f9c76abbab"
+      imageUrl: "https://images.unsplash.com/photo-1605883705077-8d3d4117a74e"
     },
     {
       name: "Honda Rebel 300cc",
-      imageUrl: "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87"
+      imageUrl: "https://images.unsplash.com/photo-1637493697481-3d6724d8accb"
     },
     {
       name: "Royal Enfield Hunter 350",
-      imageUrl: "https://images.unsplash.com/photo-1558981403-c5f9c76abbab"
+      imageUrl: "https://images.unsplash.com/photo-1599819811277-d701c75b42bc"
     },
     {
       name: "Triumph Scrambler 400 X",
-      imageUrl: "https://images.unsplash.com/photo-1558981852-426c6c22a060"
+      imageUrl: "https://images.unsplash.com/photo-1580310614729-ccd69652491d"
     },
     {
       name: "Royal Enfield Meteor 350cc",
-      imageUrl: "https://images.unsplash.com/photo-1558981403-c5f9c76abbab"
+      imageUrl: "https://images.unsplash.com/photo-1449426468159-d96dbf08f19f"
     },
     {
       name: "Honda NX500",
-      imageUrl: "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87"
+      imageUrl: "https://images.unsplash.com/photo-1595341595379-cf1cd0fb7fb1"
     },
     {
       name: "Honda CB500X",
-      imageUrl: "https://images.unsplash.com/photo-1558981852-426c6c22a060"
+      imageUrl: "https://images.unsplash.com/photo-1530696652080-36a8625f90e9"
     },
     {
       name: "Royal Enfield Himalayan 450",
-      imageUrl: "https://images.unsplash.com/photo-1558981403-c5f9c76abbab"
+      imageUrl: "https://images.unsplash.com/photo-1558981001-5864b3250a69"
     },
     {
       name: "Suzuki V-Strom 650XT 650cc",
-      imageUrl: "https://images.unsplash.com/photo-1558981852-426c6c22a060"
+      imageUrl: "https://images.unsplash.com/photo-1611241443322-78b19f8681d2"
     }
   ];
 
