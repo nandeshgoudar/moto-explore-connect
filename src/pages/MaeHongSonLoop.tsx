@@ -1,3 +1,4 @@
+
 import { Bike, Calendar, Mountain, MapPin, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -82,30 +83,43 @@ const MaeHongSonLoop = () => {
     }
   ];
 
+  // Updated motorcycles list
   const motorcycles = [
     {
-      name: "Honda CB500X",
-      type: "Adventure",
-      engineSize: "471cc",
-      experience: "Intermediate",
-      description: "A versatile adventure bike with comfortable ergonomics for long-distance touring and enough power for mountain roads.",
-      imageUrl: "https://images.unsplash.com/photo-1558981852-426c6c22a060"
-    },
-    {
-      name: "Royal Enfield Himalayan",
-      type: "Adventure",
-      engineSize: "411cc",
-      experience: "Beginner-Intermediate",
-      description: "A rugged and reliable adventure motorcycle designed for rough terrain with a comfortable upright riding position.",
+      name: "Royal Enfield Classic 350cc",
       imageUrl: "https://images.unsplash.com/photo-1558981403-c5f9c76abbab"
     },
     {
-      name: "Kawasaki Versys 650",
-      type: "Sport Touring",
-      engineSize: "649cc",
-      experience: "Intermediate-Advanced",
-      description: "A powerful sport-touring motorcycle offering excellent handling on twisty mountain roads with ample power for two-up riding.",
+      name: "Honda Rebel 300cc",
       imageUrl: "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87"
+    },
+    {
+      name: "Royal Enfield Hunter 350",
+      imageUrl: "https://images.unsplash.com/photo-1558981403-c5f9c76abbab"
+    },
+    {
+      name: "Triumph Scrambler 400 X",
+      imageUrl: "https://images.unsplash.com/photo-1558981852-426c6c22a060"
+    },
+    {
+      name: "Royal Enfield Meteor 350cc",
+      imageUrl: "https://images.unsplash.com/photo-1558981403-c5f9c76abbab"
+    },
+    {
+      name: "Honda NX500",
+      imageUrl: "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87"
+    },
+    {
+      name: "Honda CB500X",
+      imageUrl: "https://images.unsplash.com/photo-1558981852-426c6c22a060"
+    },
+    {
+      name: "Royal Enfield Himalayan 450",
+      imageUrl: "https://images.unsplash.com/photo-1558981403-c5f9c76abbab"
+    },
+    {
+      name: "Suzuki V-Strom 650XT 650cc",
+      imageUrl: "https://images.unsplash.com/photo-1558981852-426c6c22a060"
     }
   ];
 
@@ -336,39 +350,27 @@ const MaeHongSonLoop = () => {
             </div>
           </MotionWrapper>
           
-          {motorcycles.map((motorcycle, index) => (
-            <MotionWrapper key={motorcycle.name} delay={index * 100}>
-              <div className="flex flex-col md:flex-row bg-white rounded-xl shadow-md overflow-hidden mb-8 transition-transform hover:-translate-y-1 hover:shadow-lg duration-300">
-                <div className="md:w-1/3 h-64 md:h-auto">
-                  <img 
-                    src={motorcycle.imageUrl} 
-                    alt={motorcycle.name} 
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <div className="md:w-2/3 p-6 flex flex-col justify-between">
-                  <div>
-                    <h3 className="text-2xl font-bold text-motoSlate mb-2">{motorcycle.name}</h3>
-                    <div className="flex flex-wrap gap-4 mb-4">
-                      <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-motoLight text-motoBlue">
-                        {motorcycle.type}
-                      </span>
-                      <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-motoLight text-motoBlue">
-                        {motorcycle.engineSize}
-                      </span>
-                      <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-motoLight text-motoBlue">
-                        {motorcycle.experience}
-                      </span>
-                    </div>
-                    <p className="text-motoGray mb-6">{motorcycle.description}</p>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {motorcycles.map((motorcycle, index) => (
+              <MotionWrapper key={motorcycle.name} delay={index * 100}>
+                <Card className="overflow-hidden hover:shadow-lg transition-all duration-300 h-full">
+                  <div className="h-48 overflow-hidden">
+                    <img 
+                      src={motorcycle.imageUrl} 
+                      alt={motorcycle.name} 
+                      className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                    />
                   </div>
-                  <Button variant="outline" className="self-start">
-                    Select This Bike
-                  </Button>
-                </div>
-              </div>
-            </MotionWrapper>
-          ))}
+                  <CardContent className="p-4 text-center">
+                    <h3 className="text-lg font-semibold mt-2 mb-4">{motorcycle.name}</h3>
+                    <Button variant="outline" size="sm" className="w-full">
+                      Select This Bike
+                    </Button>
+                  </CardContent>
+                </Card>
+              </MotionWrapper>
+            ))}
+          </div>
         </div>
       </section>
 
