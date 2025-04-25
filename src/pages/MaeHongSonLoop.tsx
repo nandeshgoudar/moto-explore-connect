@@ -82,45 +82,6 @@ const MaeHongSonLoop = () => {
     }
   ];
 
-  const motorcycles = [
-    {
-      name: "Royal Enfield Classic 350cc",
-      imageUrl: "https://images.unsplash.com/photo-1605883705077-8d3d4117a74e"
-    },
-    {
-      name: "Honda Rebel 300cc",
-      imageUrl: "https://images.unsplash.com/photo-1637493697481-3d6724d8accb"
-    },
-    {
-      name: "Royal Enfield Hunter 350",
-      imageUrl: "https://images.unsplash.com/photo-1599819811277-d701c75b42bc"
-    },
-    {
-      name: "Triumph Scrambler 400 X",
-      imageUrl: "https://images.unsplash.com/photo-1580310614729-ccd69652491d"
-    },
-    {
-      name: "Royal Enfield Meteor 350cc",
-      imageUrl: "https://images.unsplash.com/photo-1449426468159-d96dbf08f19f"
-    },
-    {
-      name: "Honda NX500",
-      imageUrl: "https://images.unsplash.com/photo-1595341595379-cf1cd0fb7fb1"
-    },
-    {
-      name: "Honda CB500X",
-      imageUrl: "https://images.unsplash.com/photo-1530696652080-36a8625f90e9"
-    },
-    {
-      name: "Royal Enfield Himalayan 450",
-      imageUrl: "https://images.unsplash.com/photo-1558981001-5864b3250a69"
-    },
-    {
-      name: "Suzuki V-Strom 650XT 650cc",
-      imageUrl: "https://images.unsplash.com/photo-1611241443322-78b19f8681d2"
-    }
-  ];
-
   return (
     <div className="min-h-screen">
       <Navbar />
@@ -332,43 +293,6 @@ const MaeHongSonLoop = () => {
               <CarouselNext className="right-2" />
             </Carousel>
           </MotionWrapper>
-        </div>
-      </section>
-
-      {/* Motorcycles Section */}
-      <section className="py-20 bg-motoLight" id="motorcycles">
-        <div className="container-custom">
-          <MotionWrapper>
-            <div className="text-center mb-16">
-              <span className="text-motoBlue font-medium">Choose Your Ride</span>
-              <h2 className="mt-2 mb-6">Available Motorcycles</h2>
-              <p className="text-motoGray text-lg max-w-3xl mx-auto">
-                Select from our fleet of well-maintained motorcycles, each chosen for their reliability and suitability for the challenging mountain roads.
-              </p>
-            </div>
-          </MotionWrapper>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {motorcycles.map((motorcycle, index) => (
-              <MotionWrapper key={motorcycle.name} delay={index * 100}>
-                <Card className="overflow-hidden hover:shadow-lg transition-all duration-300 h-full">
-                  <div className="h-48 overflow-hidden">
-                    <img 
-                      src={motorcycle.imageUrl} 
-                      alt={motorcycle.name} 
-                      className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
-                    />
-                  </div>
-                  <CardContent className="p-4 text-center">
-                    <h3 className="text-lg font-semibold mt-2 mb-4">{motorcycle.name}</h3>
-                    <Button variant="outline" size="sm" className="w-full">
-                      Select This Bike
-                    </Button>
-                  </CardContent>
-                </Card>
-              </MotionWrapper>
-            ))}
-          </div>
         </div>
       </section>
 
