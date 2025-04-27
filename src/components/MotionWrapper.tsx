@@ -25,6 +25,7 @@ const MotionWrapper = ({
               const animateClass = getAnimationClass();
               ref.current.classList.add(animateClass);
               ref.current.style.opacity = "1";
+              ref.current.style.transform = "none";
             }
           }, delay);
         }
@@ -48,17 +49,32 @@ const MotionWrapper = ({
     };
   }, [delay, direction]);
 
-  // Define animation classes based on direction
+  const getInitialStyles = () => {
+    switch (direction) {
+      case "left":
+        return "translate-x-[-100px]";
+      case "right":
+        return "translate-x-[100px]";
+      case "up":
+        return "translate-y-[50px]";
+      case "down":
+        return "translate-y-[-50px]";
+      case "scale":
+        return "scale-95";
+      case "fade":
+      default:
+        return "";
+    }
+  };
+
   const getAnimationClass = () => {
     switch (direction) {
       case "left":
-        return "animate-slide-from-left";
       case "right":
-        return "animate-slide-from-right";
+        return "animate-slide-from-side";
       case "up":
-        return "animate-fade-in";
       case "down":
-        return "animate-slide-in";
+        return "animate-slide-from-vertical";
       case "scale":
         return "animate-scale-in";
       case "fade":
@@ -70,7 +86,7 @@ const MotionWrapper = ({
   return (
     <div 
       ref={ref} 
-      className={`opacity-0 transition-all duration-500 ${className}`}
+      className={`opacity-0 ${getInitialStyles()} transition-all duration-700 ease-out ${className}`}
       style={{ transitionDelay: `${delay}ms` }}
     >
       {children}
