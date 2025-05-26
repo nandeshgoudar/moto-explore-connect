@@ -7,10 +7,10 @@ const Hero = () => {
       id="home" 
       className="relative min-h-screen flex items-center pt-20 bg-cover bg-center"
       style={{
-        backgroundImage: "linear-gradient(to bottom, rgba(26, 31, 44, 0.6), rgba(26, 31, 44, 0.3)), url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05')"
+        backgroundImage: "linear-gradient(to bottom, rgba(26, 31, 44, 0.3), rgba(26, 31, 44, 0.1)), url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05')"
       }}
     >
-      <div className="absolute inset-0 bg-gradient-to-b from-motoSlate/40 to-motoSlate/20"></div>
+      <div className="absolute inset-0 bg-gradient-to-b from-motoSlate/20 to-motoSlate/10"></div>
       
       <div className="container-custom relative z-10 py-20 md:py-32">
         <div className="max-w-2xl">
