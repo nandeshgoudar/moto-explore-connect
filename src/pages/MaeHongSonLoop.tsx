@@ -89,6 +89,10 @@ const MaeHongSonLoop = () => {
       fit: "contain" as const
     },
     {
+      src: "/lovable-uploads/6cd1a378-9a3e-4e12-8dcd-2bc9475ca129.png",
+      alt: "Group of adventure riders during Mae Hong Son Loop trip"
+    },
+    {
       src: "https://images.unsplash.com/photo-1528181304800-259b08848526",
       alt: "Mountain road curves"
     },
