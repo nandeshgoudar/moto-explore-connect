@@ -259,6 +259,17 @@ const MaeHongSonLoop = () => {
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
                       <img 
+                        src="/lovable-uploads/941ecf41-0523-494c-8385-b72916011494.png" 
+                        alt="Motorcycle riders on the Mae Hong Son Loop" 
+                        className="w-full h-[400px] object-contain bg-gray-100"
+                      />
+                    </div>
+                  </div>
+                </CarouselItem>
+                <CarouselItem>
+                  <div className="p-1">
+                    <div className="overflow-hidden rounded-xl">
+                      <img 
                         src="https://images.unsplash.com/photo-1528181304800-259b08848526" 
                         alt="Mountain road curves" 
                         className="w-full h-[400px] object-cover"
@@ -283,17 +294,6 @@ const MaeHongSonLoop = () => {
                       <img 
                         src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86" 
                         alt="Scenic mountain views" 
-                        className="w-full h-[400px] object-cover"
-                      />
-                    </div>
-                  </div>
-                </CarouselItem>
-                <CarouselItem>
-                  <div className="p-1">
-                    <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="/lovable-uploads/941ecf41-0523-494c-8385-b72916011494.png" 
-                        alt="Motorcycle riders on the Mae Hong Son Loop" 
                         className="w-full h-[400px] object-cover"
                       />
                     </div>
