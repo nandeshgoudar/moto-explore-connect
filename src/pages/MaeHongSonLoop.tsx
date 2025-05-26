@@ -93,6 +93,10 @@ const MaeHongSonLoop = () => {
       alt: "Group of adventure riders during Mae Hong Son Loop trip"
     },
     {
+      src: "/lovable-uploads/21600869-53d3-4cd6-b853-76c9b378d567.png",
+      alt: "Motorcycle with red helmet and Peregrine Adventures flag in Thailand"
+    },
+    {
       src: "https://images.unsplash.com/photo-1528181304800-259b08848526",
       alt: "Mountain road curves"
     },
