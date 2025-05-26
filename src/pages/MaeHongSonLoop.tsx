@@ -134,6 +134,14 @@ const MaeHongSonLoop = () => {
     {
       src: "/lovable-uploads/cb3d06df-5de1-4fed-8321-f95b71548f56.png",
       alt: "Group celebrating with blue paint during Holi festival"
+    },
+    {
+      src: "/lovable-uploads/eefc641b-d11d-4f2a-a150-c57ca43a00cd.png",
+      alt: "Motorcycle riders preparing for adventure tour"
+    },
+    {
+      src: "/lovable-uploads/31085da2-e177-427d-a115-d3e1db9eed71.png",
+      alt: "Adventure riders with sport motorcycles at mountain peak"
     }
   ];
 
