@@ -288,6 +288,17 @@ const MaeHongSonLoop = () => {
                     </div>
                   </div>
                 </CarouselItem>
+                <CarouselItem>
+                  <div className="p-1">
+                    <div className="overflow-hidden rounded-xl">
+                      <img 
+                        src="/lovable-uploads/941ecf41-0523-494c-8385-b72916011494.png" 
+                        alt="Riders at the White Temple" 
+                        className="w-full h-[400px] object-cover"
+                      />
+                    </div>
+                  </div>
+                </CarouselItem>
               </CarouselContent>
               <CarouselPrevious className="left-2" />
               <CarouselNext className="right-2" />
