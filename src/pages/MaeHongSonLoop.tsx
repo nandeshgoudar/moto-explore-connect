@@ -5,7 +5,7 @@ import { Table, TableHeader, TableRow, TableHead, TableBody, TableCell } from "@
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import MotionWrapper from "../components/MotionWrapper";
-import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from "@/components/ui/carousel";
+import Gallery from "../components/Gallery";
 
 const MaeHongSonLoop = () => {
   const highlights = [
@@ -79,6 +79,26 @@ const MaeHongSonLoop = () => {
       title: "Attraction Fees",
       description: "Entry fees to national parks, viewpoints, and cultural attractions along the route are all included.",
       icon: <Calendar className="text-motoBlue w-6 h-6" />
+    }
+  ];
+
+  const galleryImages = [
+    {
+      src: "/lovable-uploads/941ecf41-0523-494c-8385-b72916011494.png",
+      alt: "Motorcycle riders on the Mae Hong Son Loop",
+      fit: "contain" as const
+    },
+    {
+      src: "https://images.unsplash.com/photo-1528181304800-259b08848526",
+      alt: "Mountain road curves"
+    },
+    {
+      src: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9",
+      alt: "Pine forests of Northern Thailand"
+    },
+    {
+      src: "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86",
+      alt: "Scenic mountain views"
     }
   ];
 
@@ -243,69 +263,11 @@ const MaeHongSonLoop = () => {
       </section>
 
       {/* Gallery Section */}
-      <section className="py-20 bg-white">
-        <div className="container-custom">
-          <MotionWrapper>
-            <div className="text-center mb-16">
-              <span className="text-motoBlue font-medium">Visual Journey</span>
-              <h2 className="mt-2 mb-6">Trip Gallery</h2>
-            </div>
-          </MotionWrapper>
-          
-          <MotionWrapper>
-            <Carousel className="max-w-5xl mx-auto">
-              <CarouselContent>
-                <CarouselItem>
-                  <div className="p-1">
-                    <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="/lovable-uploads/941ecf41-0523-494c-8385-b72916011494.png" 
-                        alt="Motorcycle riders on the Mae Hong Son Loop" 
-                        className="w-full h-[400px] object-contain bg-gray-100"
-                      />
-                    </div>
-                  </div>
-                </CarouselItem>
-                <CarouselItem>
-                  <div className="p-1">
-                    <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="https://images.unsplash.com/photo-1528181304800-259b08848526" 
-                        alt="Mountain road curves" 
-                        className="w-full h-[400px] object-cover"
-                      />
-                    </div>
-                  </div>
-                </CarouselItem>
-                <CarouselItem>
-                  <div className="p-1">
-                    <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9" 
-                        alt="Pine forests of Northern Thailand" 
-                        className="w-full h-[400px] object-cover"
-                      />
-                    </div>
-                  </div>
-                </CarouselItem>
-                <CarouselItem>
-                  <div className="p-1">
-                    <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86" 
-                        alt="Scenic mountain views" 
-                        className="w-full h-[400px] object-cover"
-                      />
-                    </div>
-                  </div>
-                </CarouselItem>
-              </CarouselContent>
-              <CarouselPrevious className="left-2" />
-              <CarouselNext className="right-2" />
-            </Carousel>
-          </MotionWrapper>
-        </div>
-      </section>
+      <Gallery 
+        title="Trip Gallery"
+        subtitle="Visual Journey"
+        images={galleryImages}
+      />
 
       {/* Booking Section */}
       <section className="py-20 bg-motoLight" id="booking">
