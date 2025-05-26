@@ -13,11 +13,6 @@ import Gallery from "../components/Gallery";
 const Index = () => {
   const galleryImages = [
     {
-      src: "/lovable-uploads/941ecf41-0523-494c-8385-b72916011494.png",
-      alt: "Motorcycle riders on the Mae Hong Son Loop",
-      fit: "contain" as const
-    },
-    {
       src: "/lovable-uploads/6cd1a378-9a3e-4e12-8dcd-2bc9475ca129.png",
       alt: "Group of adventure riders during Mae Hong Son Loop trip"
     },
@@ -32,10 +27,6 @@ const Index = () => {
     {
       src: "/lovable-uploads/b89685d5-ac92-4817-bbde-c7c90730b1a5.png",
       alt: "Adventure riders at the highest spot in Thailand sign"
-    },
-    {
-      src: "/lovable-uploads/92a4ee85-9086-4c14-84ca-b310219f20bb.png",
-      alt: "Solo rider with motorcycle at Thailand's highest point"
     },
     {
       src: "/lovable-uploads/abd471a9-d958-4a7e-a447-57f7e903f6c9.png",
@@ -58,20 +49,12 @@ const Index = () => {
       alt: "Group of riders inside motorcycle rental facility"
     },
     {
-      src: "/lovable-uploads/5f6eda8c-d3dd-469d-b39f-97e306798798.png",
-      alt: "Adventure riders group photo at White Temple"
-    },
-    {
       src: "/lovable-uploads/c0d0c9a5-81af-4a4e-a685-b6b3d0003517.png",
       alt: "Beautiful White Temple architecture with reflection pool"
     },
     {
       src: "/lovable-uploads/79d9fb7a-5d78-44d9-96cf-6bc873b7cb93.png",
       alt: "Group of riders with motorcycles at Thailand's highest spot"
-    },
-    {
-      src: "/lovable-uploads/31085da2-e177-427d-a115-d3e1db9eed71.png",
-      alt: "Adventure riders with sport motorcycles at mountain peak"
     },
     {
       src: "/lovable-uploads/27e598cc-1b33-4dcb-b507-515c694e96c8.png",
