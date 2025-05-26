@@ -95,18 +95,6 @@ const MaeHongSonLoop = () => {
     {
       src: "/lovable-uploads/21600869-53d3-4cd6-b853-76c9b378d567.png",
       alt: "Motorcycle with red helmet and Peregrine Adventures flag in Thailand"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1528181304800-259b08848526",
-      alt: "Mountain road curves"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9",
-      alt: "Pine forests of Northern Thailand"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86",
-      alt: "Scenic mountain views"
     }
   ];
 
