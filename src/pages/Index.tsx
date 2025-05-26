@@ -33,6 +33,10 @@ const Index = () => {
       alt: "Motorcycle rider at the highest spot in Thailand"
     },
     {
+      src: "/lovable-uploads/47f8f837-1bb0-47c2-92f6-8369368c7ea4.png",
+      alt: "Rider's perspective view from motorcycle helmet on the road"
+    },
+    {
       src: "/lovable-uploads/241fa1b2-5862-4211-ba83-93f8daf12620.png",
       alt: "Motorcycle with Peregrine Adventures gear bag"
     },
@@ -59,14 +63,6 @@ const Index = () => {
     {
       src: "/lovable-uploads/cb3d06df-5de1-4fed-8321-f95b71548f56.png",
       alt: "Group celebrating with blue paint during Holi festival"
-    },
-    {
-      src: "/lovable-uploads/eefc641b-d11d-4f2a-a150-c57ca43a00cd.png",
-      alt: "Motorcycle riders preparing for adventure tour"
-    },
-    {
-      src: "/lovable-uploads/31085da2-e177-427d-a115-d3e1db9eed71.png",
-      alt: "Adventure riders with sport motorcycles at mountain peak"
     }
   ];
 
