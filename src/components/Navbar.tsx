@@ -1,4 +1,5 @@
 
+
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 
@@ -71,7 +72,7 @@ const Navbar = () => {
                 </a>
               ))}
             </div>
-            <a href="#contact" className="btn-secondary">
+            <a href="#contact" className="btn-primary">
               Book a Trip
             </a>
           </div>
@@ -106,7 +107,7 @@ const Navbar = () => {
           ))}
           <a 
             href="#contact" 
-            className="btn-secondary self-start"
+            className="btn-primary self-start"
             onClick={handleNavLinkClick}
           >
             Book a Trip
@@ -118,3 +119,4 @@ const Navbar = () => {
 };
 
 export default Navbar;
+
