@@ -1,3 +1,4 @@
+
 import { ArrowDown } from "lucide-react";
 import MotionWrapper from "./MotionWrapper";
 
@@ -41,7 +42,7 @@ const Hero = () => {
           
           <MotionWrapper delay={1200}>
             <div className="flex flex-wrap gap-4">
-              <a href="#destinations" className="btn-secondary">
+              <a href="#destinations" className="btn-primary">
                 Explore Destinations
               </a>
               <a href="#about" className="btn-outline border-white text-white hover:bg-white/20">
