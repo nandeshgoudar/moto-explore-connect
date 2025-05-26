@@ -1,4 +1,5 @@
 
+
 import MotionWrapper from "./MotionWrapper";
 
 interface GalleryImage {
@@ -35,7 +36,7 @@ const Gallery = ({ title, subtitle, images, className = "" }: GalleryProps) => {
                   src={image.src}
                   alt={image.alt}
                   className={`w-full h-[300px] transition-transform duration-300 group-hover:scale-105 ${
-                    image.fit === "contain" 
+                    index === 0 || image.fit === "contain" 
                       ? "object-contain bg-gray-100" 
                       : "object-cover"
                   }`}
@@ -50,3 +51,4 @@ const Gallery = ({ title, subtitle, images, className = "" }: GalleryProps) => {
 };
 
 export default Gallery;
+
