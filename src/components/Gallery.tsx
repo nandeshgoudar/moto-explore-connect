@@ -1,5 +1,4 @@
 
-import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from "@/components/ui/carousel";
 import MotionWrapper from "./MotionWrapper";
 
 interface GalleryImage {
@@ -29,29 +28,21 @@ const Gallery = ({ title, subtitle, images, className = "" }: GalleryProps) => {
         )}
         
         <MotionWrapper>
-          <Carousel className="max-w-5xl mx-auto">
-            <CarouselContent>
-              {images.map((image, index) => (
-                <CarouselItem key={index}>
-                  <div className="p-1">
-                    <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src={image.src}
-                        alt={image.alt}
-                        className={`w-full h-[400px] ${
-                          image.fit === "contain" 
-                            ? "object-contain bg-gray-100" 
-                            : "object-cover"
-                        }`}
-                      />
-                    </div>
-                  </div>
-                </CarouselItem>
-              ))}
-            </CarouselContent>
-            <CarouselPrevious className="left-2" />
-            <CarouselNext className="right-2" />
-          </Carousel>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            {images.map((image, index) => (
+              <div key={index} className="overflow-hidden rounded-xl group">
+                <img 
+                  src={image.src}
+                  alt={image.alt}
+                  className={`w-full h-[300px] transition-transform duration-300 group-hover:scale-105 ${
+                    image.fit === "contain" 
+                      ? "object-contain bg-gray-100" 
+                      : "object-cover"
+                  }`}
+                />
+              </div>
+            ))}
+          </div>
         </MotionWrapper>
       </div>
     </section>
