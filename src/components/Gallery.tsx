@@ -36,7 +36,7 @@ const Gallery = ({ title, subtitle, images, className = "" }: GalleryProps) => {
                   alt={image.alt}
                   className={`w-full h-[300px] transition-transform duration-300 group-hover:scale-105 ${
                     index === 0 
-                      ? "object-fill" 
+                      ? "object-scale-down bg-gray-100" 
                       : image.fit === "contain" 
                         ? "object-contain bg-gray-100" 
                         : "object-cover"
