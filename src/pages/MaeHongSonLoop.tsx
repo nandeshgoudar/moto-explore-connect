@@ -95,10 +95,6 @@ const MaeHongSonLoop = () => {
     {
       src: "/lovable-uploads/21600869-53d3-4cd6-b853-76c9b378d567.png",
       alt: "Motorcycle with red helmet and Peregrine Adventures flag in Thailand"
-    },
-    {
-      src: "/lovable-uploads/fa4b2805-2691-495a-82d7-9b1427c72aac.png",
-      alt: "Travelers experiencing local hill tribe culture and traditional textiles"
     }
   ];
 
