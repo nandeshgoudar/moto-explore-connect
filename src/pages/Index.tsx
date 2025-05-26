@@ -4,7 +4,6 @@ import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 import AboutSection from "../components/AboutSection";
 import DestinationsSection from "../components/DestinationsSection";
-import TestimonialsSection from "../components/TestimonialsSection";
 import CommunitySection from "../components/CommunitySection";
 import ContactSection from "../components/ContactSection";
 import Footer from "../components/Footer";
@@ -12,10 +11,6 @@ import Gallery from "../components/Gallery";
 
 const Index = () => {
   const galleryImages = [
-    {
-      src: "/lovable-uploads/6cd1a378-9a3e-4e12-8dcd-2bc9475ca129.png",
-      alt: "Group of adventure riders during Mae Hong Son Loop trip"
-    },
     {
       src: "/lovable-uploads/21600869-53d3-4cd6-b853-76c9b378d567.png",
       alt: "Motorcycle with red helmet and Peregrine Adventures flag in Thailand"
@@ -31,10 +26,6 @@ const Index = () => {
     {
       src: "/lovable-uploads/abd471a9-d958-4a7e-a447-57f7e903f6c9.png",
       alt: "Motorcycle rider at the highest spot in Thailand"
-    },
-    {
-      src: "/lovable-uploads/47f8f837-1bb0-47c2-92f6-8369368c7ea4.png",
-      alt: "Rider's perspective view from motorcycle helmet on the road"
     },
     {
       src: "/lovable-uploads/241fa1b2-5862-4211-ba83-93f8daf12620.png",
@@ -77,7 +68,6 @@ const Index = () => {
         subtitle="Captured Moments"
         images={galleryImages}
       />
-      <TestimonialsSection />
       <CommunitySection />
       <ContactSection />
       <Footer />
