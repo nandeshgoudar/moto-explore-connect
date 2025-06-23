@@ -1,4 +1,3 @@
-
 import { MapPin } from "lucide-react";
 import MotionWrapper from "./MotionWrapper";
 import { Link } from "react-router-dom";
@@ -22,6 +21,15 @@ const DestinationsSection = () => {
       tags: ["Cultural", "Relaxed", "2 Days"],
       link: "/golden-triangle",
       price: "₹40,000"
+    },
+    {
+      title: "Ha Giang Loop",
+      location: "Northern Vietnam",
+      description: "Conquer Vietnam's most spectacular mountain loop through dramatic karst landscapes and ethnic minority villages.",
+      image: "https://images.unsplash.com/photo-1501854140801-50d01698950b",
+      tags: ["Adventure", "Mountain", "5 Days"],
+      link: "/ha-giang-loop",
+      price: "₹85,000"
     }
   ];
 
