@@ -282,7 +282,7 @@ const HaGiangLoop = () => {
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 <div>
                   <p className="font-medium mb-1">Price:</p>
-                  <p className="text-2xl font-bold text-motoBlue">₹85,000 per rider</p>
+                  <p className="text-2xl font-bold text-motoBlue">₹40,000 per rider</p>
                   <p className="text-sm text-motoGray mt-1">₹35,000 passenger/pillion</p>
                 </div>
                 <div>
@@ -295,14 +295,14 @@ const HaGiangLoop = () => {
                 </div>
                 <div>
                   <p className="font-medium mb-1">Difficulty:</p>
-                  <p className="text-xl">Advanced</p>
+                  <p className="text-xl">Intermediate</p>
                 </div>
               </div>
               
               <h3 className="text-xl font-semibold mb-4">Upcoming Dates</h3>
               <div className="space-y-4 mb-8">
                 <div className="bg-white p-4 rounded-lg flex justify-between items-center">
-                  <span>November 10-15, 2024</span>
+                  <span>November 10-15, 2025</span>
                   <span className="text-motoBlue font-medium">4 spots left</span>
                 </div>
                 <div className="bg-white p-4 rounded-lg flex justify-between items-center">
