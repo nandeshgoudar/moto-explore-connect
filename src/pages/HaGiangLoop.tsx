@@ -283,7 +283,6 @@ const HaGiangLoop = () => {
                 <div>
                   <p className="font-medium mb-1">Price:</p>
                   <p className="text-2xl font-bold text-motoBlue">₹40,000 per rider</p>
-                  <p className="text-sm text-motoGray mt-1">₹35,000 passenger/pillion</p>
                 </div>
                 <div>
                   <p className="font-medium mb-1">Duration:</p>
