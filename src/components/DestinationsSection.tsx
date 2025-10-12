@@ -29,7 +29,7 @@ const DestinationsSection = () => {
       image: "https://images.unsplash.com/photo-1501854140801-50d01698950b",
       tags: ["Adventure", "Mountain", "5 Days"],
       link: "/ha-giang-loop",
-      price: "₹85,000"
+      price: "₹40,000"
     }
   ];
 
