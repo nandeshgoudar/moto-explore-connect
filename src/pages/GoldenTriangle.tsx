@@ -114,8 +114,8 @@ const GoldenTriangle = () => {
             <MotionWrapper direction="right" delay={300}>
               <div className="rounded-xl overflow-hidden shadow-lg h-full">
                 <img 
-                  src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" 
-                  alt="Golden Triangle" 
+                  src="/lovable-uploads/6cd1a378-9a3e-4e12-8dcd-2bc9475ca129.png" 
+                  alt="Group of adventure riders during Golden Triangle trip" 
                   className="w-full h-[400px] object-cover"
                 />
               </div>
@@ -219,17 +219,6 @@ const GoldenTriangle = () => {
                       <img 
                         src="/lovable-uploads/acbb138b-6c0f-4f8b-b6bb-e2064d840555.png" 
                         alt="Group of riders posing at the famous White Temple in Chiang Rai" 
-                        className="w-full h-[400px] object-cover"
-                      />
-                    </div>
-                  </div>
-                </CarouselItem>
-                <CarouselItem>
-                  <div className="p-1">
-                    <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="/lovable-uploads/79d9fb7a-5d78-44d9-96cf-6bc873b7cb93.png" 
-                        alt="Group of riders with motorcycles at Thailand's highest spot" 
                         className="w-full h-[400px] object-cover"
                       />
                     </div>
