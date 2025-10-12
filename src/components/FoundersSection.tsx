@@ -3,16 +3,16 @@ import MotionWrapper from "./MotionWrapper";
 const FoundersSection = () => {
   const founders = [
     {
-      name: "Founder Name 1",
-      role: "Co-Founder & Lead Guide",
+      name: "Akshaj Bhagat",
+      role: "The Adventurer Who Never Stops Exploring",
       image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&auto=format&fit=crop&q=80",
-      bio: "Passionate about motorcycle adventures with over 15 years of riding experience across continents. Specializes in creating unforgettable journeys through Asia's most scenic routes."
+      bio: "A skydiver, motorcyclist, and lifelong thrill seeker, Akshaj Bhagat is the spirit of adventure personified. Having explored some of the world's most breathtaking routes on two wheels, from the mountains of Thailand to the high roads of Vietnam, Akshaj believes that travel is not just about places, it's about the people, the stories, and the moments that change you. As the youngest Indian BASE jumper, Akshaj has always lived on the edge but with purpose. His vision for Peregrine Adventures is to create a community that celebrates freedom, courage, and the joy of discovering the world differently. Blending his passion for exploration with a deep sense of connection, Akshaj leads every experience with authenticity, energy, and an unshakable belief that adventure should be for everyone."
     },
     {
-      name: "Founder Name 2",
-      role: "Co-Founder & Operations",
-      image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&auto=format&fit=crop&q=80",
-      bio: "Expert in adventure travel logistics and cultural experiences. Dedicated to ensuring every ride is safe, comfortable, and enriched with authentic local connections."
+      name: "Brigadier Deep Bhagat (Retd.)",
+      role: "The Strategist and the Soul of Discipline",
+      image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&auto=format&fit=crop&q=80",
+      bio: "With decades of leadership experience in the Indian Army, Brig. Deep Bhagat brings structure, wisdom, and an unwavering commitment to safety and excellence to Peregrine Adventures. A man who has spent his life navigating both the chaos of the battlefield and the calm of the mountains, he understands what it truly means to lead with courage, clarity, and compassion. A passionate traveler himself, he has trekked through the Himalayas, explored remote landscapes, and lived by the values of resilience and preparation values that now form the foundation of every Peregrine expedition. His presence ensures that every journey is not just thrilling but thoughtfully designed, safe, and purposeful."
     }
   ];
 
