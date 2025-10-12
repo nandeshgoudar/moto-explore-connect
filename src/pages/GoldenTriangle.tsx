@@ -105,7 +105,7 @@ const GoldenTriangle = () => {
                   </li>
                   <li className="flex items-start">
                     <span className="bg-motoLight text-motoBlue p-1 rounded-full mr-3 mt-1">✓</span>
-                    <span>All meals included</span>
+                    <span>Breakfast and dinner included</span>
                   </li>
                 </ul>
               </div>

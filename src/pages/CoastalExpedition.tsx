@@ -145,7 +145,7 @@ const CoastalExpedition = () => {
                   </li>
                   <li className="flex items-start">
                     <span className="bg-motoLight text-motoBlue p-1 rounded-full mr-3 mt-1">✓</span>
-                    <span>Welcome and farewell dinners included</span>
+                    <span>Breakfast and dinner included daily</span>
                   </li>
                 </ul>
               </div>

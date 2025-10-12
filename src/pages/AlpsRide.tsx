@@ -137,7 +137,7 @@ const AlpsRide = () => {
                   </li>
                   <li className="flex items-start">
                     <span className="bg-motoLight text-motoBlue p-1 rounded-full mr-3 mt-1">✓</span>
-                    <span>9 nights in premium hotels with breakfast</span>
+                    <span>9 nights in premium hotels with breakfast and dinner</span>
                   </li>
                   <li className="flex items-start">
                     <span className="bg-motoLight text-motoBlue p-1 rounded-full mr-3 mt-1">✓</span>

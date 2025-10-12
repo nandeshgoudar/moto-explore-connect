@@ -125,7 +125,7 @@ const HaGiangLoop = () => {
                   </li>
                   <li className="flex items-start">
                     <span className="bg-motoLight text-motoBlue p-1 rounded-full mr-3 mt-1">✓</span>
-                    <span>All meals and permits included</span>
+                    <span>Breakfast, dinner, and all permits included</span>
                   </li>
                 </ul>
               </div>

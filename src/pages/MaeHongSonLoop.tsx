@@ -66,18 +66,18 @@ const MaeHongSonLoop = () => {
       icon: <Bike className="text-motoBlue w-6 h-6" />
     },
     {
-      title: "Fuel",
-      description: "All fuel costs covered throughout the journey, so you can focus on enjoying the ride without worrying about expenses.",
+      title: "Meals",
+      description: "Breakfast and dinner included daily. Lunch is not included, giving you flexibility to explore local cuisine.",
       icon: <MapPin className="text-motoBlue w-6 h-6" />
     },
     {
       title: "Accommodation",
-      description: "3 nights in carefully selected boutique hotels and traditional Thai lodges, including breakfast.",
+      description: "3 nights in carefully selected boutique hotels and traditional Thai lodges.",
       icon: <Users className="text-motoBlue w-6 h-6" />
     },
     {
-      title: "Attraction Fees",
-      description: "Entry fees to national parks, viewpoints, and cultural attractions along the route are all included.",
+      title: "Fuel & Fees",
+      description: "All fuel costs and entry fees to national parks, viewpoints, and cultural attractions are included.",
       icon: <Calendar className="text-motoBlue w-6 h-6" />
     }
   ];
@@ -343,16 +343,24 @@ const MaeHongSonLoop = () => {
               <h3 className="text-xl font-semibold mb-4">Upcoming Dates</h3>
               <div className="space-y-4 mb-8">
                 <div className="bg-motoLight p-4 rounded-lg flex justify-between items-center">
-                  <span>November 10-13, 2024</span>
-                  <span className="text-motoBlue font-medium">4 spots left</span>
-                </div>
-                <div className="bg-motoLight p-4 rounded-lg flex justify-between items-center">
-                  <span>December 15-18, 2024</span>
+                  <span>December 18-21, 2025</span>
                   <span className="text-motoBlue font-medium">6 spots left</span>
                 </div>
                 <div className="bg-motoLight p-4 rounded-lg flex justify-between items-center">
-                  <span>January 5-8, 2025</span>
+                  <span>January 10-13, 2026</span>
                   <span className="text-motoBlue font-medium">8 spots left</span>
+                </div>
+                <div className="bg-motoLight p-4 rounded-lg flex justify-between items-center">
+                  <span>January 24-27, 2026</span>
+                  <span className="text-motoBlue font-medium">7 spots left</span>
+                </div>
+                <div className="bg-motoLight p-4 rounded-lg flex justify-between items-center">
+                  <span>February 7-10, 2026</span>
+                  <span className="text-motoBlue font-medium">8 spots left</span>
+                </div>
+                <div className="bg-motoLight p-4 rounded-lg flex justify-between items-center">
+                  <span>February 21-24, 2026</span>
+                  <span className="text-motoBlue font-medium">6 spots left</span>
                 </div>
               </div>
               
