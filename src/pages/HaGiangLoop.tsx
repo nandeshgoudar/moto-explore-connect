@@ -305,7 +305,7 @@ const HaGiangLoop = () => {
                   <span className="text-motoBlue font-medium">4 spots left</span>
                 </div>
                 <div className="bg-white p-4 rounded-lg flex justify-between items-center">
-                  <span>December 5-10, 2024</span>
+                  <span>December 5-10, 2025</span>
                   <span className="text-motoBlue font-medium">6 spots left</span>
                 </div>
                 <div className="bg-white p-4 rounded-lg flex justify-between items-center">
