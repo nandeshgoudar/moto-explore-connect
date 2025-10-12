@@ -195,8 +195,8 @@ const GoldenTriangle = () => {
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
                       <img 
-                        src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" 
-                        alt="Golden Triangle landscape" 
+                        src="/lovable-uploads/27e598cc-1b33-4dcb-b507-515c694e96c8.png" 
+                        alt="Solo rider at Golden Triangle landmark" 
                         className="w-full h-[400px] object-cover"
                       />
                     </div>
@@ -206,8 +206,8 @@ const GoldenTriangle = () => {
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
                       <img 
-                        src="https://images.unsplash.com/photo-1596422846543-75c6fc197021" 
-                        alt="White Temple Chiang Rai" 
+                        src="/lovable-uploads/c0d0c9a5-81af-4a4e-a685-b6b3d0003517.png" 
+                        alt="Beautiful White Temple architecture with reflection pool" 
                         className="w-full h-[400px] object-cover"
                       />
                     </div>
@@ -217,8 +217,30 @@ const GoldenTriangle = () => {
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
                       <img 
-                        src="https://images.unsplash.com/photo-1593436878396-e943a3cac98d" 
-                        alt="Mekong River" 
+                        src="/lovable-uploads/acbb138b-6c0f-4f8b-b6bb-e2064d840555.png" 
+                        alt="Group of riders posing at the famous White Temple in Chiang Rai" 
+                        className="w-full h-[400px] object-cover"
+                      />
+                    </div>
+                  </div>
+                </CarouselItem>
+                <CarouselItem>
+                  <div className="p-1">
+                    <div className="overflow-hidden rounded-xl">
+                      <img 
+                        src="/lovable-uploads/79d9fb7a-5d78-44d9-96cf-6bc873b7cb93.png" 
+                        alt="Group of riders with motorcycles at Thailand's highest spot" 
+                        className="w-full h-[400px] object-cover"
+                      />
+                    </div>
+                  </div>
+                </CarouselItem>
+                <CarouselItem>
+                  <div className="p-1">
+                    <div className="overflow-hidden rounded-xl">
+                      <img 
+                        src="/lovable-uploads/6db7f27c-4660-4b6e-ac55-f442d05ae4c5.png" 
+                        alt="Adventure riders at motorcycle rental shop in Thailand" 
                         className="w-full h-[400px] object-cover"
                       />
                     </div>
@@ -271,16 +293,24 @@ const GoldenTriangle = () => {
               <h3 className="text-xl font-semibold mb-4">Upcoming Dates</h3>
               <div className="space-y-4 mb-8">
                 <div className="bg-white p-4 rounded-lg flex justify-between items-center">
-                  <span>October 20-21, 2024</span>
-                  <span className="text-motoBlue font-medium">3 spots left</span>
+                  <span>December 12-13, 2025</span>
+                  <span className="text-motoBlue font-medium">6 spots left</span>
                 </div>
                 <div className="bg-white p-4 rounded-lg flex justify-between items-center">
-                  <span>November 15-16, 2024</span>
-                  <span className="text-motoBlue font-medium">5 spots left</span>
-                </div>
-                <div className="bg-white p-4 rounded-lg flex justify-between items-center">
-                  <span>December 10-11, 2024</span>
+                  <span>January 16-17, 2026</span>
                   <span className="text-motoBlue font-medium">8 spots left</span>
+                </div>
+                <div className="bg-white p-4 rounded-lg flex justify-between items-center">
+                  <span>January 30-31, 2026</span>
+                  <span className="text-motoBlue font-medium">7 spots left</span>
+                </div>
+                <div className="bg-white p-4 rounded-lg flex justify-between items-center">
+                  <span>February 13-14, 2026</span>
+                  <span className="text-motoBlue font-medium">8 spots left</span>
+                </div>
+                <div className="bg-white p-4 rounded-lg flex justify-between items-center">
+                  <span>February 27-28, 2026</span>
+                  <span className="text-motoBlue font-medium">6 spots left</span>
                 </div>
               </div>
               
