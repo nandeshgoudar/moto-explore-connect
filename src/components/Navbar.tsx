@@ -1,19 +1,20 @@
-
-
 import { useState, useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const location = useLocation();
+  const isHomePage = location.pathname === '/';
 
   // Navigation links
   const navLinks = [
-    { title: "Home", href: "#home" },
-    { title: "About", href: "#about" },
-    { title: "Destinations", href: "#destinations" },
-    { title: "Community", href: "#community" },
-    { title: "Contact", href: "#contact" },
+    { title: "Home", href: "/" },
+    { title: "About", href: "/#about" },
+    { title: "Destinations", href: "/#destinations" },
+    { title: "Community", href: "/#community" },
+    { title: "Contact", href: "/#contact" },
   ];
 
   // Handle scroll effect for navbar
@@ -48,7 +49,7 @@ const Navbar = () => {
       <div className="container-custom">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <a href="#home" className="flex items-center space-x-2">
+          <Link to="/" className="flex items-center space-x-2">
             <img 
               src="/lovable-uploads/860be3ac-0696-4f45-9f2c-e0b4ee4a3753.png" 
               alt="Peregrine Adventures" 
@@ -57,24 +58,24 @@ const Navbar = () => {
             <span className="text-xl font-display font-bold text-foreground">
               Peregrine<span className="text-motoBlue">Adventures</span>
             </span>
-          </a>
+          </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             <div className="flex items-center space-x-6">
               {navLinks.map((link) => (
-                <a
+                <Link
                   key={link.title}
-                  href={link.href}
+                  to={link.href}
                   className="text-foreground hover:text-motoBlue transition-colors font-medium relative after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-0.5 after:-bottom-1 after:left-0 after:bg-motoBlue after:origin-bottom-right after:transition-transform after:duration-300 hover:after:scale-x-100 hover:after:origin-bottom-left"
                 >
                   {link.title}
-                </a>
+                </Link>
               ))}
             </div>
-            <a href="#contact" className="btn-primary">
+            <Link to="/#contact" className="btn-primary">
               Book a Trip
-            </a>
+            </Link>
           </div>
 
           {/* Mobile Menu Toggle */}
@@ -96,22 +97,22 @@ const Navbar = () => {
       >
         <div className="container-custom py-8 flex flex-col space-y-6">
           {navLinks.map((link) => (
-            <a
+            <Link
               key={link.title}
-              href={link.href}
+              to={link.href}
               className="text-foreground hover:text-motoBlue transition-colors text-lg font-medium py-2"
               onClick={handleNavLinkClick}
             >
               {link.title}
-            </a>
+            </Link>
           ))}
-          <a 
-            href="#contact" 
+          <Link 
+            to="/#contact" 
             className="btn-primary self-start"
             onClick={handleNavLinkClick}
           >
             Book a Trip
-          </a>
+          </Link>
         </div>
       </div>
     </nav>
