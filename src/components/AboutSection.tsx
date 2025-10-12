@@ -88,40 +88,6 @@ const AboutSection = () => {
           </MotionWrapper>
         </div>
 
-        {/* Picture Gallery Section */}
-        <div className="mt-24">
-          <MotionWrapper>
-            <div className="text-center max-w-3xl mx-auto mb-12">
-              <span className="text-motoBlue font-medium">Photo Gallery</span>
-              <h2 className="mt-2 mb-6">Moments from the Road</h2>
-              <p className="text-motoGray text-lg">
-                Experience the beauty and adventure of motorcycle travel through these snapshots from our journeys around the world.
-              </p>
-            </div>
-          </MotionWrapper>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {galleryImages.map((image, index) => (
-              <MotionWrapper key={index} direction="up" delay={index * 200}>
-                <div className="rounded-xl overflow-hidden shadow-lg group hover:shadow-xl transition-all duration-300">
-                  <div className="relative aspect-[4/3] overflow-hidden">
-                    <img 
-                      src={image.src} 
-                      alt={image.alt} 
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                      loading="lazy" 
-                    />
-                    <div className="absolute inset-0 bg-motoBlue/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                      <div className="bg-white/90 p-2 rounded-full">
-                        <Image className="w-6 h-6 text-motoBlue" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </MotionWrapper>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   );

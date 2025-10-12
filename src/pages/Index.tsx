@@ -8,6 +8,7 @@ import CommunitySection from "../components/CommunitySection";
 import ContactSection from "../components/ContactSection";
 import Footer from "../components/Footer";
 import Gallery from "../components/Gallery";
+import FoundersSection from "../components/FoundersSection";
 
 const Index = () => {
   const galleryImages = [
@@ -68,6 +69,7 @@ const Index = () => {
         subtitle="Captured Moments"
         images={galleryImages}
       />
+      <FoundersSection />
       <CommunitySection />
       <ContactSection />
       <Footer />
