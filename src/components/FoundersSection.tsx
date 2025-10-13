@@ -40,7 +40,9 @@ const FoundersSection = () => {
                   <img 
                     src={founder.image}
                     alt={founder.name}
-                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                    className={`w-full h-full object-cover hover:scale-105 transition-transform duration-500 ${
+                      founder.name === "Akshaj Bhagat" ? "scale-125 object-[center_35%]" : ""
+                    }`}
                     loading="lazy"
                   />
                 </div>
