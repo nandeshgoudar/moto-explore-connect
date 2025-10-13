@@ -6,7 +6,7 @@ const FoundersSection = () => {
     {
       name: "Akshaj Bhagat",
       role: "The Spirit of Adventure",
-      image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&auto=format&fit=crop&q=80",
+      image: "/lovable-uploads/akshaj-photo.jpeg",
       bio: "A skydiver, motorcyclist, and the youngest Indian BASE jumper, Akshaj Bhagat lives and breathes adventure. From riding through the mountains of Thailand to skydiving across borders, he's built his life around exploring the world differently. Through Peregrine Adventures, he aims to create a community that celebrates freedom, courage, and authentic travel experiences where every journey tells a story.",
       instagram: "https://www.instagram.com/awwwkshaj?igsh=bDZvZzh3a3VqZzNq&utm_source=qr"
     },
