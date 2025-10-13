@@ -13,7 +13,7 @@ const FoundersSection = () => {
     {
       name: "Brigadier Deep Bhagat (Retd.)",
       role: "The Guiding Force",
-      image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&auto=format&fit=crop&q=80",
+      image: "/lovable-uploads/deep-photo.jpeg",
       bio: "With decades of leadership in the Indian Army, Brig. Deep Bhagat brings unmatched experience, discipline, and a deep respect for the spirit of exploration. A passionate traveler himself, he ensures that every Peregrine journey is not just thrilling but thoughtfully crafted, safe, and meaningful.",
       instagram: "https://www.instagram.com/awwwkshaj?igsh=bDZvZzh3a3VqZzNq&utm_source=qr"
     }
