@@ -41,7 +41,7 @@ const FoundersSection = () => {
                     src={founder.image}
                     alt={founder.name}
                     className={`w-full h-full object-cover hover:scale-105 transition-transform duration-500 ${
-                      founder.name === "Akshaj Bhagat" ? "scale-125 object-[center_0%]" : ""
+                      founder.name === "Akshaj Bhagat" ? "scale-150 -translate-y-12" : ""
                     }`}
                     loading="lazy"
                   />
