@@ -40,33 +40,33 @@ const Kazakhstan = () => {
     },
     {
       day: 2,
-      title: "Skills Assessment at Shymbulak",
-      description: "Transfer to Shymbulak Resort. Morning skills assessment followed by group sessions on beginner and intermediate slopes. Introduction to proper techniques and safety protocols.",
-      distance: "Full day training"
+      title: "Skills Assessment at Shymbulak (With Coach)",
+      description: "Transfer to Shymbulak Resort. Morning skills assessment with your professional coach followed by group sessions on beginner and intermediate slopes. Introduction to proper techniques and safety protocols.",
+      distance: "Full day coaching"
     },
     {
       day: 3,
-      title: "Intermediate Training",
-      description: "Progress to more challenging terrain. Focus on carving techniques, speed control, and freestyle basics. Afternoon video analysis session.",
-      distance: "Full day training"
+      title: "Intermediate Training (With Coach)",
+      description: "Second day with your coach. Progress to more challenging terrain. Focus on carving techniques, speed control, and freestyle basics. Afternoon video analysis session.",
+      distance: "Full day coaching"
     },
     {
       day: 4,
-      title: "Advanced Terrain & Freestyle",
-      description: "Explore advanced slopes and terrain parks. Learn jumps, tricks, and rail slides with safety spotters. Evening group session on mountain safety.",
-      distance: "Full day training"
+      title: "Advanced Techniques (With Coach)",
+      description: "Final day with your coach. Explore advanced slopes and terrain parks. Learn jumps, tricks, and rail slides with safety spotters. Evening group session on mountain safety and independent riding tips.",
+      distance: "Full day coaching"
     },
     {
       day: 5,
-      title: "Backcountry Experience",
-      description: "Guided backcountry snowboarding experience with avalanche safety briefing. Explore powder runs and natural features with expert guides.",
-      distance: "Full day adventure"
+      title: "Independent Practice & Exploration",
+      description: "Put your new skills to practice! Explore Shymbulak at your own pace. Practice on your favorite runs, try new terrain, and enjoy the mountain with fellow riders.",
+      distance: "Full day free riding"
     },
     {
       day: 6,
-      title: "Free Riding & Competition",
-      description: "Free riding morning followed by friendly camp competition in the afternoon. Evening awards ceremony and farewell dinner.",
-      distance: "Full day riding"
+      title: "Free Riding & Fun Competition",
+      description: "Continue practicing independently. Optional friendly camp competition in the afternoon. Evening awards ceremony and farewell dinner celebrating your progress.",
+      distance: "Full day free riding"
     },
     {
       day: 7,
