@@ -36,25 +36,25 @@ const Sapa = () => {
       day: 1,
       title: "Hanoi to Pom Coong",
       description: "Begin your adventure leaving the bustling capital, riding through scenic countryside towards the mountainous northwest. Experience rural Vietnam as you make your way to Pom Coong.",
-      distance: "~180km"
+      distance: "~140km"
     },
     {
       day: 2,
       title: "Pom Coong to Moc Chau",
       description: "Continue through stunning mountain passes and tea plantations. Moc Chau plateau offers breathtaking views of rolling hills covered in tea and coffee plantations.",
-      distance: "~150km"
+      distance: "~75km"
     },
     {
       day: 3,
       title: "Moc Chau to Son La",
       description: "Ride through winding mountain roads, visiting local markets and experiencing the diverse ethnic cultures of the region. Son La offers rich history and mountain scenery.",
-      distance: "~130km"
+      distance: "~115km"
     },
     {
       day: 4,
       title: "Son La to Sapa",
       description: "The most scenic day as you climb towards Sapa through dramatic mountain passes. Experience the famous Tram Ton Pass, the highest mountain pass in Vietnam.",
-      distance: "~170km"
+      distance: "~220km"
     },
     {
       day: 5,
@@ -66,7 +66,7 @@ const Sapa = () => {
       day: 6,
       title: "Sapa to Hanoi",
       description: "Return journey to Hanoi via the scenic Lao Cai route. Enjoy your final mountain views before arriving back in the capital, completing an unforgettable adventure.",
-      distance: "~320km"
+      distance: "~330km"
     }
   ];
 
