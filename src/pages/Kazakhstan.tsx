@@ -41,20 +41,20 @@ const Kazakhstan = () => {
     {
       day: 2,
       title: "Skills Assessment at Shymbulak (With Coach)",
-      description: "Transfer to Shymbulak Resort. Morning skills assessment with your professional coach followed by group sessions on beginner and intermediate slopes. Introduction to proper techniques and safety protocols.",
-      distance: "Full day coaching"
+      description: "Transfer to Shymbulak Resort. 2-3 hour morning coaching session with skills assessment on beginner and intermediate slopes. Introduction to proper techniques and safety protocols. Rest of the day for independent practice.",
+      distance: "2-3 hours coaching + free riding"
     },
     {
       day: 3,
       title: "Intermediate Training (With Coach)",
-      description: "Second day with your coach. Progress to more challenging terrain. Focus on carving techniques, speed control, and freestyle basics. Afternoon video analysis session.",
-      distance: "Full day coaching"
+      description: "2-3 hour coaching session focusing on more challenging terrain. Learn carving techniques, speed control, and freestyle basics. Afternoon free for independent practice and exploration.",
+      distance: "2-3 hours coaching + free riding"
     },
     {
       day: 4,
       title: "Advanced Techniques (With Coach)",
-      description: "Final day with your coach. Explore advanced slopes and terrain parks. Learn jumps, tricks, and rail slides with safety spotters. Evening group session on mountain safety and independent riding tips.",
-      distance: "Full day coaching"
+      description: "Final 2-3 hour coaching session on advanced slopes and terrain parks. Learn jumps, tricks, and rail slides with safety spotters. Rest of the day for practice and mountain safety discussion.",
+      distance: "2-3 hours coaching + free riding"
     },
     {
       day: 5,
