@@ -262,7 +262,7 @@ const Kazakhstan = () => {
                     <div className="space-y-3 mb-6">
                       <div className="flex items-center gap-3 p-3 bg-motoLight rounded-lg">
                         <MapPin className="w-5 h-5 text-motoBlue" />
-                        <span>January 15-21, 2026</span>
+                        <span>January 18-24, 2026</span>
                       </div>
                       <div className="flex items-center gap-3 p-3 bg-motoLight rounded-lg">
                         <MapPin className="w-5 h-5 text-motoBlue" />
