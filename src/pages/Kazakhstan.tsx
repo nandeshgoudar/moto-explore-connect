@@ -65,7 +65,7 @@ const Kazakhstan = () => {
     {
       day: 6,
       title: "Free Riding & Fun Competition",
-      description: "Continue practicing independently. Optional friendly camp competition in the afternoon. Evening awards ceremony and farewell dinner celebrating your progress.",
+      description: "Continue practicing independently. Optional friendly camp competition in the afternoon. Evening farewell dinner celebrating your progress.",
       distance: "Full day free riding"
     },
     {
