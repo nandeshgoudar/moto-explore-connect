@@ -30,6 +30,15 @@ const DestinationsSection = () => {
       tags: ["Adventure", "Mountain", "5 Days"],
       link: "/ha-giang-loop",
       price: "₹40,000"
+    },
+    {
+      title: "Sapa Adventure",
+      location: "Northern Vietnam",
+      description: "Journey through Vietnam's stunning northwest from Hanoi to Sapa, exploring terraced rice fields and mountain villages.",
+      image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482",
+      tags: ["Scenic", "Cultural", "6 Days"],
+      link: "/sapa",
+      price: "₹84,999"
     }
   ];
 
