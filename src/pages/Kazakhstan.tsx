@@ -248,7 +248,7 @@ const Kazakhstan = () => {
                     <div className="mt-6 pt-6 border-t">
                       <div className="flex justify-between items-center">
                         <span className="text-lg font-semibold">Price per person</span>
-                        <span className="text-2xl font-bold text-motoBlue">₹65,999</span>
+                        <span className="text-2xl font-bold text-motoBlue">₹70,000</span>
                       </div>
                     </div>
                   </CardContent>
