@@ -51,8 +51,8 @@ const Footer = () => {
                 </a>
               </li>
               <li>
-                <a href="#community" className="text-white/70 hover:text-motoBlue transition-colors">
-                  Community
+                <a href="#adventure" className="text-white/70 hover:text-motoBlue transition-colors">
+                  Adventure
                 </a>
               </li>
               <li>

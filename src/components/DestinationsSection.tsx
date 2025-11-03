@@ -39,6 +39,15 @@ const DestinationsSection = () => {
       tags: ["Scenic", "Cultural", "6 Days"],
       link: "/sapa",
       price: "₹84,999"
+    },
+    {
+      title: "Kazakhstan Snowboarding Camp",
+      location: "Almaty, Kazakhstan",
+      description: "7-day intensive snowboarding camp in the spectacular Tian Shan Mountains with expert instruction.",
+      image: "https://images.unsplash.com/photo-1551698618-1dfe5d97d256",
+      tags: ["Snowboarding", "Winter", "7 Days"],
+      link: "/kazakhstan",
+      price: "₹65,999"
     }
   ];
 

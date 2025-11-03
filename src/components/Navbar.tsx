@@ -13,7 +13,7 @@ const Navbar = () => {
     { title: "Home", href: "/" },
     { title: "About", href: "/#about" },
     { title: "Destinations", href: "/#destinations" },
-    { title: "Community", href: "/#community" },
+    { title: "Adventure", href: "/#adventure" },
     { title: "Contact", href: "/#contact" },
   ];
 

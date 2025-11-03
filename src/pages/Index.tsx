@@ -4,7 +4,7 @@ import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 import AboutSection from "../components/AboutSection";
 import DestinationsSection from "../components/DestinationsSection";
-import CommunitySection from "../components/CommunitySection";
+import AdventureSection from "../components/AdventureSection";
 import ContactSection from "../components/ContactSection";
 import Footer from "../components/Footer";
 import Gallery from "../components/Gallery";
@@ -126,7 +126,7 @@ const Index = () => {
         images={galleryImages}
       />
       <FoundersSection />
-      <CommunitySection />
+      <AdventureSection />
       <ContactSection />
       <Footer />
     </div>
