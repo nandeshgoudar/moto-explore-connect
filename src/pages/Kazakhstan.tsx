@@ -16,8 +16,8 @@ const Kazakhstan = () => {
   const highlights = [
     {
       icon: MapPin,
-      title: "World-Class Resort",
-      description: "Experience premium slopes at Kazakhstan's top snowboarding destination"
+      title: "Shymbulak Resort",
+      description: "Experience premium slopes at Kazakhstan's premier mountain resort"
     },
     {
       icon: Users,
@@ -35,13 +35,13 @@ const Kazakhstan = () => {
     {
       day: 1,
       title: "Arrival in Almaty",
-      description: "Welcome dinner and camp briefing at our mountain resort. Meet your instructors and fellow snowboarders. Equipment fitting and resort orientation.",
+      description: "Arrive in Almaty and transfer to hotel. Welcome dinner and camp briefing. Meet your instructors and fellow snowboarders. Equipment fitting session.",
       distance: "Arrival day"
     },
     {
       day: 2,
-      title: "Skills Assessment & Beginner Slopes",
-      description: "Morning skills assessment followed by group sessions on beginner and intermediate slopes. Introduction to proper techniques and safety protocols.",
+      title: "Skills Assessment at Shymbulak",
+      description: "Transfer to Shymbulak Resort. Morning skills assessment followed by group sessions on beginner and intermediate slopes. Introduction to proper techniques and safety protocols.",
       distance: "Full day training"
     },
     {
@@ -99,7 +99,7 @@ const Kazakhstan = () => {
         <div className="relative z-10 text-center text-white px-4">
           <MotionWrapper>
             <h1 className="text-5xl md:text-6xl font-bold mb-4">Kazakhstan Snowboarding Camp</h1>
-            <p className="text-xl md:text-2xl mb-8">7-Day Winter Adventure in the Tian Shan Mountains</p>
+            <p className="text-xl md:text-2xl mb-8">7-Day Winter Adventure at Shymbulak Resort</p>
           </MotionWrapper>
         </div>
       </section>
@@ -111,13 +111,13 @@ const Kazakhstan = () => {
             <div className="max-w-4xl mx-auto">
               <h2 className="mb-6">Master the Mountains of Kazakhstan</h2>
               <p className="text-lg text-motoGray mb-6">
-                Experience world-class snowboarding in the spectacular Tian Shan Mountains of Kazakhstan. Our 7-day intensive snowboarding camp combines professional instruction, breathtaking alpine terrain, and an unforgettable mountain adventure.
+                Experience world-class snowboarding at Shymbulak Resort in the spectacular Tian Shan Mountains of Kazakhstan. Our 7-day intensive snowboarding camp combines professional instruction, breathtaking alpine terrain, and an unforgettable mountain adventure with accommodation in Almaty.
               </p>
               <p className="text-lg text-motoGray mb-6">
-                From beginner-friendly slopes to challenging backcountry terrain, this camp is designed for snowboarders of all levels. Train with expert instructors, explore pristine powder, and push your limits in one of Central Asia's most stunning winter destinations.
+                From beginner-friendly slopes to challenging backcountry terrain, this camp is designed for snowboarders of all levels. Train with expert instructors at Shymbulak, explore pristine powder, and push your limits in one of Central Asia's most stunning winter destinations.
               </p>
               <p className="text-lg text-motoGray">
-                <strong>What's Included:</strong> The camp price covers professional instruction, equipment rental, accommodation, lift passes, and all training sessions. Meals and personal equipment purchases are not included, giving you flexibility to choose based on your preferences.
+                <strong>What's Included:</strong> The camp price covers round-trip flights, professional instruction, equipment rental, accommodation in Almaty, lift passes, and all training sessions. Meals and personal equipment purchases are not included, giving you flexibility to choose based on your preferences.
               </p>
             </div>
           </MotionWrapper>
