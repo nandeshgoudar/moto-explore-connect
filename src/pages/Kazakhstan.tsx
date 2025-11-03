@@ -77,9 +77,12 @@ const Kazakhstan = () => {
   ];
 
   const galleryImages = [
-    "https://images.unsplash.com/photo-1551698618-1dfe5d97d256",
-    "https://images.unsplash.com/photo-1521133573892-e44906baee46",
-    "https://images.unsplash.com/photo-1418290232843-5d7a0bd3f1d9"
+    "/lovable-uploads/kazakhstan-1.jpeg",
+    "/lovable-uploads/kazakhstan-2.jpeg",
+    "/lovable-uploads/kazakhstan-3.jpeg",
+    "/lovable-uploads/kazakhstan-4.jpeg",
+    "/lovable-uploads/kazakhstan-5.jpeg",
+    "/lovable-uploads/kazakhstan-6.jpeg"
   ];
 
   return (
