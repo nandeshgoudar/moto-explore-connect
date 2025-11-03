@@ -71,10 +71,15 @@ const Sapa = () => {
   ];
 
   const galleryImages = [
-    "https://images.unsplash.com/photo-1583417319070-4a69db38a482",
-    "https://images.unsplash.com/photo-1528127269322-539801943592",
-    "https://images.unsplash.com/photo-1555400038-63f5ba517a47",
-    "https://images.unsplash.com/photo-1583652921178-217d99e099d3"
+    "/lovable-uploads/sapa-1.jpg",
+    "/lovable-uploads/sapa-2.jpeg",
+    "/lovable-uploads/sapa-3.jpeg",
+    "/lovable-uploads/sapa-4.jpeg",
+    "/lovable-uploads/sapa-5.jpeg",
+    "/lovable-uploads/sapa-6.jpeg",
+    "/lovable-uploads/sapa-7.jpeg",
+    "/lovable-uploads/sapa-8.jpeg",
+    "/lovable-uploads/sapa-9.jpeg"
   ];
 
   return (
