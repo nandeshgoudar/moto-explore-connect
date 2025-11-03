@@ -108,8 +108,11 @@ const Sapa = () => {
               <p className="text-lg text-motoGray mb-6">
                 Embark on an unforgettable 6-day motorcycle adventure from Hanoi to Sapa, traversing the stunning northwest mountains of Vietnam. This journey takes you through rolling tea plantations, dramatic mountain passes, and traditional ethnic minority villages, culminating in the breathtaking mountain town of Sapa.
               </p>
+              <p className="text-lg text-motoGray mb-6">
+                Experience Vietnam's most scenic mountain routes, including the famous Tram Ton Pass, and immerse yourself in the rich culture of the highland regions. Visit iconic attractions including Fansipan (the "Roof of Indochina"), the picturesque Cat Cat Village, and the spectacular Bach Long Glass Bridge. From terraced rice fields to misty mountain peaks, this ride offers the perfect blend of adventure and cultural discovery.
+              </p>
               <p className="text-lg text-motoGray">
-                Experience Vietnam's most scenic mountain routes, including the famous Tram Ton Pass, and immerse yourself in the rich culture of the highland regions. From terraced rice fields to misty mountain peaks, this ride offers the perfect blend of adventure and cultural discovery.
+                <strong>What's Included:</strong> The tour price covers big bikes, fuel, accommodation, and all attraction tickets. Food is not included, giving riders the flexibility to choose meals based on their appetite and preferences throughout the journey.
               </p>
             </div>
           </MotionWrapper>
