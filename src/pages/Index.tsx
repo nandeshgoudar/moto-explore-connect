@@ -55,6 +55,62 @@ const Index = () => {
     {
       src: "/lovable-uploads/cb3d06df-5de1-4fed-8321-f95b71548f56.png",
       alt: "Group celebrating with blue paint during Holi festival"
+    },
+    {
+      src: "/lovable-uploads/sapa-1.jpg",
+      alt: "Sapa journey - waterfall bridge with mountain village"
+    },
+    {
+      src: "/lovable-uploads/sapa-2.jpeg",
+      alt: "Sapa journey - scenic mountain road"
+    },
+    {
+      src: "/lovable-uploads/sapa-3.jpeg",
+      alt: "Sapa journey - riding through mountain landscapes"
+    },
+    {
+      src: "/lovable-uploads/sapa-4.jpeg",
+      alt: "Sapa journey - mountain pass views"
+    },
+    {
+      src: "/lovable-uploads/sapa-5.jpeg",
+      alt: "Sapa journey - traditional village architecture"
+    },
+    {
+      src: "/lovable-uploads/sapa-6.jpeg",
+      alt: "Sapa journey - mountain vistas"
+    },
+    {
+      src: "/lovable-uploads/sapa-7.jpeg",
+      alt: "Sapa journey - cultural experiences"
+    },
+    {
+      src: "/lovable-uploads/sapa-8.jpeg",
+      alt: "Sapa journey - scenic stops"
+    },
+    {
+      src: "/lovable-uploads/sapa-9.jpeg",
+      alt: "Sapa journey - mountain adventures"
+    },
+    {
+      src: "/lovable-uploads/sapa-10.jpeg",
+      alt: "Sapa journey - waterfall bridge and mountains"
+    },
+    {
+      src: "/lovable-uploads/sapa-11.jpeg",
+      alt: "Sapa journey - traditional mountain house over stream"
+    },
+    {
+      src: "/lovable-uploads/sapa-12.jpeg",
+      alt: "Sapa journey - terraced rice fields and mountain views"
+    },
+    {
+      src: "/lovable-uploads/sapa-13.jpeg",
+      alt: "Sapa journey - mountain lake with dramatic skies"
+    },
+    {
+      src: "/lovable-uploads/sapa-14.jpeg",
+      alt: "Sapa journey - Fansipan Legend clock tower"
     }
   ];
 
