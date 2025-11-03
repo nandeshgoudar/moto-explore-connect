@@ -78,7 +78,6 @@ const Kazakhstan = () => {
 
   const galleryImages = [
     "/lovable-uploads/kazakhstan-1.jpeg",
-    "/lovable-uploads/kazakhstan-2.jpeg",
     "/lovable-uploads/kazakhstan-3.jpeg",
     "/lovable-uploads/kazakhstan-4.jpeg",
     "/lovable-uploads/kazakhstan-5.jpeg",
