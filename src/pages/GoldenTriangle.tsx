@@ -47,6 +47,7 @@ const GoldenTriangle = () => {
   ];
 
   const galleryImages = [
+    "/lovable-uploads/golden-triangle-group.jpeg",
     "/lovable-uploads/27e598cc-1b33-4dcb-b507-515c694e96c8.png",
     "/lovable-uploads/c0d0c9a5-81af-4a4e-a685-b6b3d0003517.png",
     "/lovable-uploads/acbb138b-6c0f-4f8b-b6bb-e2064d840555.png",
