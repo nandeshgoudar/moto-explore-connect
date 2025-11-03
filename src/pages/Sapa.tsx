@@ -79,7 +79,12 @@ const Sapa = () => {
     "/lovable-uploads/sapa-6.jpeg",
     "/lovable-uploads/sapa-7.jpeg",
     "/lovable-uploads/sapa-8.jpeg",
-    "/lovable-uploads/sapa-9.jpeg"
+    "/lovable-uploads/sapa-9.jpeg",
+    "/lovable-uploads/sapa-10.jpeg",
+    "/lovable-uploads/sapa-11.jpeg",
+    "/lovable-uploads/sapa-12.jpeg",
+    "/lovable-uploads/sapa-13.jpeg",
+    "/lovable-uploads/sapa-14.jpeg"
   ];
 
   return (
