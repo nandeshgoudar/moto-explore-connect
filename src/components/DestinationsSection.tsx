@@ -47,7 +47,7 @@ const DestinationsSection = () => {
       image: "https://images.unsplash.com/photo-1551698618-1dfe5d97d256",
       tags: ["Snowboarding", "Winter", "7 Days"],
       link: "/kazakhstan",
-      price: "₹65,999"
+      price: "₹64,999"
     }
   ];
 
