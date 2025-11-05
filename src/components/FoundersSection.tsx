@@ -36,13 +36,11 @@ const FoundersSection = () => {
           {founders.map((founder, index) => (
             <MotionWrapper key={founder.name} direction={index === 0 ? "left" : "right"} delay={index * 200 + 300}>
               <div className="bg-motoLight rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <div className="aspect-square overflow-hidden">
-                  <img 
+                <div className="aspect-square overflow-hidden bg-motoSlate/5">
+                  <img
                     src={founder.image}
                     alt={founder.name}
-                    className={`w-full h-full object-cover hover:scale-105 transition-transform duration-500 ${
-                      founder.name === "Akshaj Bhagat" ? "scale-150 translate-y-24" : ""
-                    }`}
+                    className="w-full h-full object-contain hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
                 </div>

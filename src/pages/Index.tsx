@@ -4,7 +4,7 @@ import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 import AboutSection from "../components/AboutSection";
 import DestinationsSection from "../components/DestinationsSection";
-import CommunitySection from "../components/CommunitySection";
+import AdventureSection from "../components/AdventureSection";
 import ContactSection from "../components/ContactSection";
 import Footer from "../components/Footer";
 import Gallery from "../components/Gallery";
@@ -55,6 +55,62 @@ const Index = () => {
     {
       src: "/assests/cb3d06df-5de1-4fed-8321-f95b71548f56.png",
       alt: "Group celebrating with blue paint during Holi festival"
+    },
+    {
+      src: "/assests/sapa-1.jpg",
+      alt: "Sapa journey - waterfall bridge with mountain village"
+    },
+    {
+      src: "/assests/sapa-2.jpeg",
+      alt: "Sapa journey - scenic mountain road"
+    },
+    {
+      src: "/assests/sapa-3.jpeg",
+      alt: "Sapa journey - riding through mountain landscapes"
+    },
+    {
+      src: "/assests/sapa-4.jpeg",
+      alt: "Sapa journey - mountain pass views"
+    },
+    {
+      src: "/assests/sapa-5.jpeg",
+      alt: "Sapa journey - traditional village architecture"
+    },
+    {
+      src: "/assests/sapa-6.jpeg",
+      alt: "Sapa journey - mountain vistas"
+    },
+    {
+      src: "/assests/sapa-7.jpeg",
+      alt: "Sapa journey - cultural experiences"
+    },
+    {
+      src: "/assests/sapa-8.jpeg",
+      alt: "Sapa journey - scenic stops"
+    },
+    {
+      src: "/assests/sapa-9.jpeg",
+      alt: "Sapa journey - mountain adventures"
+    },
+    {
+      src: "/assests/sapa-10.jpeg",
+      alt: "Sapa journey - waterfall bridge and mountains"
+    },
+    {
+      src: "/assests/sapa-11.jpeg",
+      alt: "Sapa journey - traditional mountain house over stream"
+    },
+    {
+      src: "/assests/sapa-12.jpeg",
+      alt: "Sapa journey - terraced rice fields and mountain views"
+    },
+    {
+      src: "/assests/sapa-13.jpeg",
+      alt: "Sapa journey - mountain lake with dramatic skies"
+    },
+    {
+      src: "/assests/sapa-14.jpeg",
+      alt: "Sapa journey - Fansipan Legend clock tower"
     }
   ];
 
@@ -70,7 +126,7 @@ const Index = () => {
         images={galleryImages}
       />
       <FoundersSection />
-      <CommunitySection />
+      <AdventureSection />
       <ContactSection />
       <Footer />
     </div>

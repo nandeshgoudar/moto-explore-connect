@@ -1,92 +1,103 @@
-
-import { Bike, Calendar, Mountain, MapPin, Users, Anchor } from "lucide-react";
+import { Clock, MapPin, Users } from "lucide-react";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import MotionWrapper from "@/components/MotionWrapper";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
-import MotionWrapper from "../components/MotionWrapper";
-import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from "@/components/ui/carousel";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 
 const CoastalExpedition = () => {
   const highlights = [
     {
-      title: "Stunning Coastlines",
-      description: "Experience the dramatic beauty of the Pacific Coast with endless ocean views",
-      icon: <Anchor className="text-motoBlue w-6 h-6" />
+      icon: MapPin,
+      title: "Pacific Coast Highway",
+      description: "Experience dramatic ocean views and charming coastal towns"
     },
     {
-      title: "Expert Guides",
-      description: "Ride with experienced local guides who know all the secret viewpoints and local gems",
-      icon: <Bike className="text-motoBlue w-6 h-6" />
-    },
-    {
+      icon: Users,
       title: "Small Groups",
-      description: "Travel in intimate groups of 6-8 riders for a personalized and safe experience",
-      icon: <Users className="text-motoBlue w-6 h-6" />
+      description: "Travel in intimate groups of 6-8 riders for personalized experience"
     },
     {
-      title: "Premium Accommodations",
-      description: "Stay in carefully selected oceanfront hotels and boutique coastal lodges",
-      icon: <MapPin className="text-motoBlue w-6 h-6" />
-    },
-    {
-      title: "Flexible Dates",
-      description: "Multiple departure dates from April to October to enjoy the best coastal weather",
-      icon: <Calendar className="text-motoBlue w-6 h-6" />
+      icon: Clock,
+      title: "10-Day Journey",
+      description: "Perfect blend of coastal riding and beach exploration"
     }
   ];
 
   const itinerary = [
     {
-      day: "Day 1",
+      day: 1,
       title: "Arrival in San Francisco",
-      description: "Welcome dinner and trip briefing at our boutique hotel overlooking the Bay. Meet your guides and fellow riders."
+      description: "Welcome dinner and trip briefing at our boutique hotel overlooking the Bay. Meet your guides and fellow riders.",
+      distance: "Arrival day"
     },
     {
-      day: "Day 2",
+      day: 2,
       title: "San Francisco to Monterey",
-      description: "Begin your coastal journey south along Highway 1, stopping at Half Moon Bay and Santa Cruz."
+      description: "Begin your coastal journey south along Highway 1, stopping at Half Moon Bay and Santa Cruz.",
+      distance: "~120 miles"
     },
     {
-      day: "Day 3",
+      day: 3,
       title: "Monterey to Big Sur",
-      description: "Experience the legendary Big Sur coastline with dramatic cliffs and stunning ocean vistas."
+      description: "Experience the legendary Big Sur coastline with dramatic cliffs and stunning ocean vistas.",
+      distance: "~90 miles"
     },
     {
-      day: "Day 4",
+      day: 4,
       title: "Big Sur to San Luis Obispo",
-      description: "Continue south visiting Hearst Castle and enjoying the rugged central California coast."
+      description: "Continue south visiting Hearst Castle and enjoying the rugged central California coast.",
+      distance: "~140 miles"
     },
     {
-      day: "Day 5",
+      day: 5,
       title: "San Luis Obispo to Santa Barbara",
-      description: "Explore charming coastal towns and beautiful beaches as you approach Santa Barbara."
+      description: "Explore charming coastal towns and beautiful beaches as you approach Santa Barbara.",
+      distance: "~95 miles"
     },
     {
-      day: "Day 6",
+      day: 6,
       title: "Santa Barbara to Malibu",
-      description: "Ride through scenic Malibu with its famous beaches and coastal mountains."
+      description: "Ride through scenic Malibu with its famous beaches and coastal mountains.",
+      distance: "~80 miles"
     },
     {
-      day: "Day 7",
+      day: 7,
       title: "Rest day in Malibu",
-      description: "Relax on the beach, explore local attractions, or take an optional short ride in the Santa Monica mountains."
+      description: "Relax on the beach, explore local attractions, or take an optional short ride in the Santa Monica mountains.",
+      distance: "Local exploration"
     },
     {
-      day: "Day 8",
+      day: 8,
       title: "Malibu to San Diego",
-      description: "Complete your Pacific Coast journey through Los Angeles and Orange County to San Diego."
+      description: "Complete your Pacific Coast journey through Los Angeles and Orange County to San Diego.",
+      distance: "~145 miles"
     },
     {
-      day: "Day 9",
+      day: 9,
       title: "San Diego",
-      description: "Farewell dinner and celebration of your coastal adventure."
+      description: "Farewell dinner and celebration of your coastal adventure.",
+      distance: "Local exploration"
     },
     {
-      day: "Day 10",
+      day: 10,
       title: "Departure",
-      description: "Breakfast and transfer to San Diego airport. End of services."
+      description: "Breakfast and transfer to San Diego airport. End of services.",
+      distance: "Departure day"
     }
+  ];
+
+  const galleryImages = [
+    "https://images.unsplash.com/photo-1465379944081-7f47de8d74ac",
+    "https://images.unsplash.com/photo-1518126983606-c3b6e3e9a34a",
+    "https://images.unsplash.com/photo-1506953823976-52e1fdc0149a"
   ];
 
   return (
@@ -94,95 +105,51 @@ const CoastalExpedition = () => {
       <Navbar />
       
       {/* Hero Section */}
-      <section className="relative h-[80vh] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-b from-motoSlate/70 to-motoSlate/30 z-10"></div>
+      <section className="relative h-[60vh] flex items-center justify-center">
         <div 
-          className="absolute inset-0 bg-cover bg-center" 
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1465379944081-7f47de8d74ac')" }}
-        ></div>
-        <div className="container-custom relative z-20 text-white">
-          <MotionWrapper direction="up">
-            <h1 className="text-4xl md:text-6xl font-bold mb-4">Coastal Expedition</h1>
-            <p className="text-xl md:text-2xl mb-8 max-w-2xl">Experience the iconic Pacific Coast Highway with its breathtaking ocean views, charming coastal towns, and winding seaside roads.</p>
-            <a href="#booking" className="btn-primary">
-              Book Your Adventure
-            </a>
+          className="absolute inset-0 bg-cover bg-center"
+          style={{
+            backgroundImage: "url('https://images.unsplash.com/photo-1465379944081-7f47de8d74ac')",
+          }}
+        >
+          <div className="absolute inset-0 bg-motoSlate/60"></div>
+        </div>
+        <div className="relative z-10 text-center text-white px-4">
+          <MotionWrapper>
+            <h1 className="text-5xl md:text-6xl font-bold mb-4">Coastal Expedition</h1>
+            <p className="text-xl md:text-2xl mb-8">The Iconic Pacific Coast Highway</p>
           </MotionWrapper>
         </div>
       </section>
 
-      {/* Overview Section */}
-      <section className="py-20 bg-white" id="overview">
+      {/* Trip Overview */}
+      <section className="section">
         <div className="container-custom">
           <MotionWrapper>
-            <div className="text-center mb-16">
-              <span className="text-motoBlue font-medium">The Ultimate Coastal Experience</span>
-              <h2 className="mt-2 mb-6">Trip Overview</h2>
+            <div className="max-w-4xl mx-auto">
+              <h2 className="mb-6">Experience California's Pacific Coast</h2>
+              <p className="text-lg text-motoGray mb-6">
+                Experience the iconic Pacific Coast Highway with its breathtaking ocean views, charming coastal towns, and winding seaside roads. Our 10-day Coastal Expedition takes you along the legendary Pacific Coast Highway from San Francisco to San Diego.
+              </p>
+              <p className="text-lg text-motoGray mb-6">
+                From the dramatic cliffs of Big Sur to the sunny beaches of Southern California, this trip offers the perfect blend of riding experiences for motorcycle enthusiasts who appreciate scenic beauty and coastal charm. Explore charming towns, visit historic landmarks like Hearst Castle, and ride one of the world's most beautiful coastal routes.
+              </p>
+              <p className="text-lg text-motoGray">
+                <strong>What's Included:</strong> The tour price covers big bikes, fuel, accommodation, and all attraction tickets. Food is not included, giving riders the flexibility to choose meals based on their appetite and preferences throughout the journey.
+              </p>
             </div>
           </MotionWrapper>
-          
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <MotionWrapper direction="left" delay={200}>
-              <div>
-                <p className="text-lg mb-6">
-                  Our 10-day Coastal Expedition takes you along the legendary Pacific Coast Highway from San Francisco to San Diego. This carefully curated route combines relaxed coastal riding, breathtaking ocean views, and luxury accommodations.
-                </p>
-                <p className="text-lg mb-6">
-                  From the dramatic cliffs of Big Sur to the sunny beaches of Southern California, this trip offers the perfect blend of riding experiences for motorcycle enthusiasts who appreciate scenic beauty and coastal charm.
-                </p>
-                <ul className="space-y-3 text-lg">
-                  <li className="flex items-start">
-                    <span className="bg-motoLight text-motoBlue p-1 rounded-full mr-3 mt-1">✓</span>
-                    <span>600 miles of iconic Pacific coastline</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="bg-motoLight text-motoBlue p-1 rounded-full mr-3 mt-1">✓</span>
-                    <span>9 nights in premium oceanfront hotels</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="bg-motoLight text-motoBlue p-1 rounded-full mr-3 mt-1">✓</span>
-                    <span>Support vehicle for luggage transfer</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="bg-motoLight text-motoBlue p-1 rounded-full mr-3 mt-1">✓</span>
-                    <span>Breakfast and dinner included daily</span>
-                  </li>
-                </ul>
-              </div>
-            </MotionWrapper>
-            
-            <MotionWrapper direction="right" delay={300}>
-              <div className="rounded-xl overflow-hidden shadow-lg h-full">
-                <img 
-                  src="https://images.unsplash.com/photo-1518126983606-c3b6e3e9a34a" 
-                  alt="Pacific Coast Highway" 
-                  className="w-full h-[400px] object-cover"
-                />
-              </div>
-            </MotionWrapper>
-          </div>
-        </div>
-      </section>
 
-      {/* Highlights Section */}
-      <section className="py-20 bg-motoLight">
-        <div className="container-custom">
-          <MotionWrapper>
-            <div className="text-center mb-16">
-              <span className="text-motoBlue font-medium">What Makes This Trip Special</span>
-              <h2 className="mt-2 mb-6">Trip Highlights</h2>
-            </div>
-          </MotionWrapper>
-          
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {/* Highlights */}
+          <div className="grid md:grid-cols-3 gap-8 mt-16">
             {highlights.map((highlight, index) => (
-              <MotionWrapper key={highlight.title} delay={index * 100} direction="up">
-                <Card className="h-full hover:shadow-md transition-shadow">
-                  <CardContent className="p-6">
-                    <div className="mb-4 bg-motoLight inline-block p-3 rounded-lg">
-                      {highlight.icon}
+              <MotionWrapper key={highlight.title} delay={index * 100 + 200}>
+                <Card className="text-center h-full">
+                  <CardContent className="pt-6">
+                    <div className="w-16 h-16 bg-motoBlue/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <highlight.icon className="w-8 h-8 text-motoBlue" />
                     </div>
-                    <h3 className="text-xl font-semibold mb-3">{highlight.title}</h3>
+                    <h3 className="text-xl font-semibold mb-2">{highlight.title}</h3>
                     <p className="text-motoGray">{highlight.description}</p>
                   </CardContent>
                 </Card>
@@ -192,151 +159,155 @@ const CoastalExpedition = () => {
         </div>
       </section>
 
-      {/* Itinerary Section */}
-      <section className="py-20 bg-white" id="itinerary">
+      {/* Itinerary */}
+      <section className="section bg-motoLight">
         <div className="container-custom">
           <MotionWrapper>
-            <div className="text-center mb-16">
-              <span className="text-motoBlue font-medium">Day by Day</span>
-              <h2 className="mt-2 mb-6">Trip Itinerary</h2>
-              <p className="text-motoGray text-lg max-w-3xl mx-auto">
-                Our carefully planned route takes you along the most scenic sections of the Pacific Coast Highway.
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <h2 className="mb-4">10-Day Itinerary</h2>
+              <p className="text-lg text-motoGray">
+                A carefully planned route along the most scenic sections of the Pacific Coast Highway
               </p>
             </div>
           </MotionWrapper>
-          
-          <div className="max-w-4xl mx-auto">
+
+          <div className="max-w-4xl mx-auto space-y-6">
             {itinerary.map((day, index) => (
-              <MotionWrapper key={day.day} delay={index * 100}>
-                <div className="mb-8 border-l-4 border-motoBlue pl-6 py-2">
-                  <h3 className="text-motoBlue font-bold text-lg">{day.day}: {day.title}</h3>
-                  <p className="text-motoGray mt-2">{day.description}</p>
-                </div>
+              <MotionWrapper key={day.day} delay={index * 100 + 200}>
+                <Card>
+                  <CardContent className="p-6">
+                    <div className="flex items-start gap-4">
+                      <div className="flex-shrink-0 w-16 h-16 bg-motoBlue text-white rounded-full flex items-center justify-center font-bold text-lg">
+                        Day {day.day}
+                      </div>
+                      <div className="flex-grow">
+                        <h3 className="text-xl font-semibold mb-2">{day.title}</h3>
+                        <p className="text-motoGray mb-2">{day.description}</p>
+                        <p className="text-sm text-motoBlue font-medium">{day.distance}</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
               </MotionWrapper>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Gallery Section */}
-      <section className="py-20 bg-motoLight">
+      {/* Gallery */}
+      <section className="section">
         <div className="container-custom">
           <MotionWrapper>
-            <div className="text-center mb-16">
-              <span className="text-motoBlue font-medium">Visual Journey</span>
-              <h2 className="mt-2 mb-6">Trip Gallery</h2>
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <h2 className="mb-4">Gallery</h2>
+              <p className="text-lg text-motoGray">
+                Stunning coastal views from the Pacific Coast Highway
+              </p>
             </div>
           </MotionWrapper>
-          
-          <MotionWrapper>
+
+          <MotionWrapper delay={200}>
             <Carousel className="max-w-5xl mx-auto">
               <CarouselContent>
-                <CarouselItem>
-                  <div className="p-1">
-                    <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="https://images.unsplash.com/photo-1465379944081-7f47de8d74ac" 
-                        alt="Pacific Coast Highway" 
-                        className="w-full h-[400px] object-cover"
-                      />
+                {galleryImages.map((image, index) => (
+                  <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                    <div className="p-2">
+                      <div className="aspect-[4/3] overflow-hidden rounded-lg">
+                        <img
+                          src={image}
+                          alt={`Coastal Expedition ${index + 1}`}
+                          className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
+                          loading="lazy"
+                        />
+                      </div>
                     </div>
-                  </div>
-                </CarouselItem>
-                <CarouselItem>
-                  <div className="p-1">
-                    <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="https://images.unsplash.com/photo-1518126983606-c3b6e3e9a34a" 
-                        alt="Coastal view" 
-                        className="w-full h-[400px] object-cover"
-                      />
-                    </div>
-                  </div>
-                </CarouselItem>
-                <CarouselItem>
-                  <div className="p-1">
-                    <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="https://images.unsplash.com/photo-1506953823976-52e1fdc0149a" 
-                        alt="Beach sunset" 
-                        className="w-full h-[400px] object-cover"
-                      />
-                    </div>
-                  </div>
-                </CarouselItem>
+                  </CarouselItem>
+                ))}
               </CarouselContent>
-              <CarouselPrevious className="left-2" />
-              <CarouselNext className="right-2" />
+              <CarouselPrevious />
+              <CarouselNext />
             </Carousel>
           </MotionWrapper>
         </div>
       </section>
 
       {/* Booking Section */}
-      <section className="py-20 bg-white" id="booking">
+      <section className="section bg-motoLight">
         <div className="container-custom">
-          <MotionWrapper>
-            <div className="text-center mb-16">
-              <span className="text-motoBlue font-medium">Reserve Your Spot</span>
-              <h2 className="mt-2 mb-6">Book Your Coastal Expedition</h2>
-              <p className="text-motoGray text-lg max-w-3xl mx-auto">
-                Spaces are limited to ensure a quality experience. Reserve your spot now for this unforgettable motorcycle journey.
-              </p>
-            </div>
-          </MotionWrapper>
-          
-          <div className="max-w-2xl mx-auto bg-motoLight p-8 rounded-xl shadow-md">
+          <div className="max-w-4xl mx-auto">
             <MotionWrapper>
-              <h3 className="text-xl font-semibold mb-6">Trip Details</h3>
-              <div className="grid md:grid-cols-2 gap-6 mb-8">
-                <div>
-                  <p className="font-medium mb-1">Price:</p>
-                  <p className="text-2xl font-bold text-motoBlue">€4,250 per rider</p>
-                  <p className="text-sm text-motoGray mt-1">€1,750 passenger/pillion</p>
-                </div>
-                <div>
-                  <p className="font-medium mb-1">Duration:</p>
-                  <p className="text-xl">10 days, 9 nights</p>
-                </div>
-                <div>
-                  <p className="font-medium mb-1">Group Size:</p>
-                  <p className="text-xl">6-8 riders</p>
-                </div>
-                <div>
-                  <p className="font-medium mb-1">Difficulty:</p>
-                  <p className="text-xl">Easy to Intermediate</p>
-                </div>
-              </div>
-              
-              <h3 className="text-xl font-semibold mb-4">Upcoming Dates</h3>
-              <div className="space-y-4 mb-8">
-                <div className="bg-white p-4 rounded-lg flex justify-between items-center">
-                  <span>May 12-21, 2024</span>
-                  <span className="text-motoBlue font-medium">3 spots left</span>
-                </div>
-                <div className="bg-white p-4 rounded-lg flex justify-between items-center">
-                  <span>June 16-25, 2024</span>
-                  <span className="text-motoBlue font-medium">5 spots left</span>
-                </div>
-                <div className="bg-white p-4 rounded-lg flex justify-between items-center">
-                  <span>September 8-17, 2024</span>
-                  <span className="text-motoBlue font-medium">7 spots left</span>
-                </div>
-              </div>
-              
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button className="bg-motoBlue hover:bg-motoBlue/90 text-white">
-                  Book Now
-                </Button>
-                <Button variant="outline">
-                  Request Information
-                </Button>
+              <div className="text-center mb-12">
+                <h2 className="mb-4">Book Your Coastal Expedition</h2>
+                <p className="text-lg text-motoGray">
+                  Join us for this incredible 10-day coastal journey
+                </p>
               </div>
             </MotionWrapper>
+
+            <div className="grid md:grid-cols-2 gap-8">
+              <MotionWrapper delay={200}>
+                <Card>
+                  <CardContent className="p-6">
+                    <h3 className="text-xl font-semibold mb-4">Trip Details</h3>
+                    <div className="space-y-3">
+                      <div className="flex items-center gap-3">
+                        <Clock className="w-5 h-5 text-motoBlue" />
+                        <span>10 Days / 9 Nights</span>
+                      </div>
+                      <div className="flex items-center gap-3">
+                        <MapPin className="w-5 h-5 text-motoBlue" />
+                        <span>San Francisco to San Diego</span>
+                      </div>
+                      <div className="flex items-center gap-3">
+                        <Users className="w-5 h-5 text-motoBlue" />
+                        <span>Small Group (Max 8 riders)</span>
+                      </div>
+                    </div>
+                    <div className="mt-6 pt-6 border-t">
+                      <div className="flex justify-between items-center">
+                        <span className="text-lg font-semibold">Price per person</span>
+                        <span className="text-2xl font-bold text-motoBlue">€4,250</span>
+                      </div>
+                      <p className="text-sm text-motoGray mt-2">€1,750 passenger/pillion</p>
+                    </div>
+                  </CardContent>
+                </Card>
+              </MotionWrapper>
+
+              <MotionWrapper delay={300}>
+                <Card>
+                  <CardContent className="p-6">
+                    <h3 className="text-xl font-semibold mb-4">Upcoming Dates</h3>
+                    <div className="space-y-3 mb-6">
+                      <div className="flex items-center gap-3 p-3 bg-motoLight rounded-lg">
+                        <MapPin className="w-5 h-5 text-motoBlue" />
+                        <span>May 12-21, 2025</span>
+                      </div>
+                      <div className="flex items-center gap-3 p-3 bg-motoLight rounded-lg">
+                        <MapPin className="w-5 h-5 text-motoBlue" />
+                        <span>June 16-25, 2025</span>
+                      </div>
+                      <div className="flex items-center gap-3 p-3 bg-motoLight rounded-lg">
+                        <MapPin className="w-5 h-5 text-motoBlue" />
+                        <span>September 8-17, 2025</span>
+                      </div>
+                    </div>
+                    <div className="space-y-3">
+                      <Button className="w-full" size="lg">
+                        Book Now
+                      </Button>
+                      <Button variant="outline" className="w-full" size="lg">
+                        Contact Us
+                      </Button>
+                    </div>
+                  </CardContent>
+                </Card>
+              </MotionWrapper>
+            </div>
           </div>
         </div>
       </section>
-      
+
       <Footer />
     </div>
   );

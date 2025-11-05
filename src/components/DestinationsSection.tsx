@@ -30,6 +30,24 @@ const DestinationsSection = () => {
       tags: ["Adventure", "Mountain", "5 Days"],
       link: "/ha-giang-loop",
       price: "₹40,000"
+    },
+    {
+      title: "Sapa Adventure",
+      location: "Northern Vietnam",
+      description: "Journey through Vietnam's stunning northwest from Hanoi to Sapa, exploring terraced rice fields and mountain villages.",
+      image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482",
+      tags: ["Scenic", "Cultural", "6 Days"],
+      link: "/sapa",
+      price: "₹84,999"
+    },
+    {
+      title: "Kazakhstan Snowboarding Camp",
+      location: "Almaty, Kazakhstan",
+      description: "7-day intensive snowboarding camp in the spectacular Tian Shan Mountains with expert instruction.",
+      image: "https://images.unsplash.com/photo-1551698618-1dfe5d97d256",
+      tags: ["Snowboarding", "Winter", "7 Days"],
+      link: "/kazakhstan",
+      price: "₹65,999"
     }
   ];
 
