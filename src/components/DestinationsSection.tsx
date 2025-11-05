@@ -8,7 +8,7 @@ const DestinationsSection = () => {
       title: "Mae Hong Son Loop",
       location: "Northern Thailand",
       description: "Experience the legendary 600km mountain route with 1,864 curves through Thailand's northern mountains and valleys.",
-      image: "https://images.unsplash.com/photo-1528181304800-259b08848526",
+      image: "/assests/mai_hong_overview.JPG",
       tags: ["Mountain", "Scenic", "4 Days"],
       link: "/mae-hong-son-loop",
       price: "₹70,000"
@@ -26,7 +26,7 @@ const DestinationsSection = () => {
       title: "Ha Giang Loop",
       location: "Northern Vietnam",
       description: "Conquer Vietnam's most spectacular mountain loop through dramatic karst landscapes and ethnic minority villages.",
-      image: "https://images.unsplash.com/photo-1501854140801-50d01698950b",
+      image: "/assests/ha_giang_overview.JPG",
       tags: ["Adventure", "Mountain", "5 Days"],
       link: "/ha-giang-loop",
       price: "₹40,000"

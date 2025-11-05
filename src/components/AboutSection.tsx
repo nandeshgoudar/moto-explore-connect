@@ -53,11 +53,11 @@ const AboutSection = () => {
           <MotionWrapper direction="left" delay={300}>
             <div className="relative">
               <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-xl">
-                <img 
-                  src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86" 
-                  alt="Low angle photography of trees at daytime" 
+                <img
+                  src="/assests/akshaj_father.jpg"
+                  alt="Akshaj and his father on a motorcycle adventure"
                   className="w-full h-full object-cover"
-                  loading="lazy" 
+                  loading="lazy"
                 />
               </div>
               <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-motoAccent rounded-2xl -z-10"></div>

@@ -113,9 +113,9 @@ const GoldenTriangle = () => {
             
             <MotionWrapper direction="right" delay={300}>
               <div className="rounded-xl overflow-hidden shadow-lg h-full">
-                <img 
-                  src="/lovable-uploads/6cd1a378-9a3e-4e12-8dcd-2bc9475ca129.png" 
-                  alt="Group of adventure riders during Golden Triangle trip" 
+                <img
+                  src="/assests/6cd1a378-9a3e-4e12-8dcd-2bc9475ca129.png"
+                  alt="Group of adventure riders during Golden Triangle trip"
                   className="w-full h-[400px] object-cover"
                 />
               </div>
@@ -194,9 +194,9 @@ const GoldenTriangle = () => {
                 <CarouselItem>
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="/lovable-uploads/27e598cc-1b33-4dcb-b507-515c694e96c8.png" 
-                        alt="Solo rider at Golden Triangle landmark" 
+                      <img
+                        src="/assests/27e598cc-1b33-4dcb-b507-515c694e96c8.png"
+                        alt="Solo rider at Golden Triangle landmark"
                         className="w-full h-[400px] object-cover"
                       />
                     </div>
@@ -205,9 +205,9 @@ const GoldenTriangle = () => {
                 <CarouselItem>
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="/lovable-uploads/c0d0c9a5-81af-4a4e-a685-b6b3d0003517.png" 
-                        alt="Beautiful White Temple architecture with reflection pool" 
+                      <img
+                        src="/assests/c0d0c9a5-81af-4a4e-a685-b6b3d0003517.png"
+                        alt="Beautiful White Temple architecture with reflection pool"
                         className="w-full h-[400px] object-cover"
                       />
                     </div>
@@ -216,9 +216,9 @@ const GoldenTriangle = () => {
                 <CarouselItem>
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="/lovable-uploads/acbb138b-6c0f-4f8b-b6bb-e2064d840555.png" 
-                        alt="Group of riders posing at the famous White Temple in Chiang Rai" 
+                      <img
+                        src="/assests/acbb138b-6c0f-4f8b-b6bb-e2064d840555.png"
+                        alt="Group of riders posing at the famous White Temple in Chiang Rai"
                         className="w-full h-[400px] object-cover"
                       />
                     </div>
@@ -227,9 +227,9 @@ const GoldenTriangle = () => {
                 <CarouselItem>
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="/lovable-uploads/6db7f27c-4660-4b6e-ac55-f442d05ae4c5.png" 
-                        alt="Adventure riders at motorcycle rental shop in Thailand" 
+                      <img
+                        src="/assests/6db7f27c-4660-4b6e-ac55-f442d05ae4c5.png"
+                        alt="Adventure riders at motorcycle rental shop in Thailand"
                         className="w-full h-[400px] object-cover"
                       />
                     </div>

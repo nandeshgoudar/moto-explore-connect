@@ -17,9 +17,9 @@ const Hero = () => {
         <div className="max-w-2xl">
           <MotionWrapper delay={300}>
             <div className="flex items-center gap-4 mb-6">
-              <img 
-                src="/lovable-uploads/860be3ac-0696-4f45-9f2c-e0b4ee4a3753.png" 
-                alt="Peregrine Adventures" 
+              <img
+                src="/assests/logo.png"
+                alt="Peregrine Adventures India"
                 className="h-16"
               />
               <span className="bg-motoBlue text-white px-4 py-1 rounded-full text-sm font-medium inline-block">

@@ -6,14 +6,14 @@ const FoundersSection = () => {
     {
       name: "Akshaj Bhagat",
       role: "The Spirit of Adventure",
-      image: "/lovable-uploads/akshaj-photo.jpeg",
+      image: "/assests/akshaj-photo.jpeg",
       bio: "A skydiver, motorcyclist, and the youngest Indian BASE jumper, Akshaj Bhagat lives and breathes adventure. From riding through the mountains of Thailand to skydiving across borders, he's built his life around exploring the world differently. Through Peregrine Adventures, he aims to create a community that celebrates freedom, courage, and authentic travel experiences where every journey tells a story.",
       instagram: "https://www.instagram.com/awwwkshaj?igsh=bDZvZzh3a3VqZzNq&utm_source=qr"
     },
     {
       name: "Brigadier Deep Bhagat (Retd.)",
       role: "The Guiding Force",
-      image: "/lovable-uploads/deep-photo.jpeg",
+      image: "/assests/deep-photo.jpeg",
       bio: "With decades of leadership in the Indian Army, Brig. Deep Bhagat brings unmatched experience, discipline, and a deep respect for the spirit of exploration. A passionate traveler himself, he ensures that every Peregrine journey is not just thrilling but thoughtfully crafted, safe, and meaningful.",
       instagram: "https://www.instagram.com/awwwkshaj?igsh=bDZvZzh3a3VqZzNq&utm_source=qr"
     }

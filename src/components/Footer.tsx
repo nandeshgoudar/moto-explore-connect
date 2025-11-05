@@ -17,9 +17,9 @@ const Footer = () => {
           <div className="md:col-span-1">
             <div className="mb-6">
               <a href="#home" className="flex items-center space-x-2">
-                <img 
-                  src="/lovable-uploads/860be3ac-0696-4f45-9f2c-e0b4ee4a3753.png" 
-                  alt="Peregrine Adventures" 
+                <img
+                  src="/assests/logo.png"
+                  alt="Peregrine Adventures India"
                   className="h-12"
                 />
                 <span className="text-xl font-display font-bold text-white">
@@ -102,7 +102,7 @@ const Footer = () => {
         
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-white/60 text-sm mb-4 md:mb-0">
-            © {currentYear} Peregrine Adventures. All rights reserved.
+            © {currentYear} Peregrine Adventures India. All rights reserved.
           </p>
           <div className="flex items-center space-x-4">
             <a href="#" className="text-white/60 hover:text-white text-sm transition-colors">

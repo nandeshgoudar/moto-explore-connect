@@ -6,7 +6,7 @@ const ContactSection = () => {
     {
       icon: <MapPin className="w-6 h-6 text-motoBlue" />,
       title: "Location",
-      details: "Maharashtra, India"
+      details: "India"
     },
     {
       icon: <Mail className="w-6 h-6 text-motoBlue" />,
@@ -52,8 +52,8 @@ const ContactSection = () => {
               <div className="mt-12">
                 <h3 className="mb-4">Follow Us</h3>
                 <div className="flex gap-4">
-                  <a 
-                    href="https://www.instagram.com/peregrineadventuresindia/profilecard/?igsh=MTcyd2Z3eGZ0dzA0ZQ=="
+                  <a
+                    href="https://www.instagram.com/peregrineadventuresindia/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-10 h-10 rounded-full bg-motoLight flex items-center justify-center text-motoSlate hover:bg-motoBlue hover:text-white transition-colors duration-300"

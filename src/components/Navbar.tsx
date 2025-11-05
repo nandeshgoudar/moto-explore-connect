@@ -1,20 +1,21 @@
 import { useState, useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const location = useLocation();
+  const navigate = useNavigate();
   const isHomePage = location.pathname === '/';
 
   // Navigation links
   const navLinks = [
-    { title: "Home", href: "/" },
-    { title: "About", href: "/#about" },
-    { title: "Destinations", href: "/#destinations" },
-    { title: "Community", href: "/#community" },
-    { title: "Contact", href: "/#contact" },
+    { title: "Home", href: "/", sectionId: null },
+    { title: "About", href: "/#about", sectionId: "about" },
+    { title: "Destinations", href: "/#destinations", sectionId: "destinations" },
+    { title: "Community", href: "/#community", sectionId: "community" },
+    { title: "Contact", href: "/#contact", sectionId: "contact" },
   ];
 
   // Handle scroll effect for navbar
@@ -31,10 +32,35 @@ const Navbar = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Handle clicking a navigation link when mobile menu is open
-  const handleNavLinkClick = () => {
+  // Handle navigation link click with smooth scrolling
+  const handleNavLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, sectionId: string | null) => {
+    e.preventDefault();
+
     if (isMobileMenuOpen) {
       setIsMobileMenuOpen(false);
+    }
+
+    if (!sectionId) {
+      navigate('/');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+
+    if (!isHomePage) {
+      // Navigate to home first, then scroll
+      navigate('/');
+      setTimeout(() => {
+        const element = document.getElementById(sectionId);
+        if (element) {
+          element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }, 100);
+    } else {
+      // Already on home page, just scroll
+      const element = document.getElementById(sectionId);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     }
   };
 
@@ -50,9 +76,9 @@ const Navbar = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
-            <img 
-              src="/lovable-uploads/860be3ac-0696-4f45-9f2c-e0b4ee4a3753.png" 
-              alt="Peregrine Adventures" 
+            <img
+              src="/assests/logo.png"
+              alt="Peregrine Adventures India"
               className="h-12"
             />
             <span className="text-xl font-display font-bold text-foreground">
@@ -64,18 +90,23 @@ const Navbar = () => {
           <div className="hidden md:flex items-center space-x-8">
             <div className="flex items-center space-x-6">
               {navLinks.map((link) => (
-                <Link
+                <a
                   key={link.title}
-                  to={link.href}
-                  className="text-foreground hover:text-motoBlue transition-colors font-medium relative after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-0.5 after:-bottom-1 after:left-0 after:bg-motoBlue after:origin-bottom-right after:transition-transform after:duration-300 hover:after:scale-x-100 hover:after:origin-bottom-left"
+                  href={link.href}
+                  onClick={(e) => handleNavLinkClick(e, link.sectionId)}
+                  className="text-foreground hover:text-motoBlue transition-colors font-medium relative after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-0.5 after:-bottom-1 after:left-0 after:bg-motoBlue after:origin-bottom-right after:transition-transform after:duration-300 hover:after:scale-x-100 hover:after:origin-bottom-left cursor-pointer"
                 >
                   {link.title}
-                </Link>
+                </a>
               ))}
             </div>
-            <Link to="/#contact" className="btn-primary">
+            <a
+              href="/#contact"
+              onClick={(e) => handleNavLinkClick(e, "contact")}
+              className="btn-primary cursor-pointer"
+            >
               Book a Trip
-            </Link>
+            </a>
           </div>
 
           {/* Mobile Menu Toggle */}
@@ -97,22 +128,22 @@ const Navbar = () => {
       >
         <div className="container-custom py-8 flex flex-col space-y-6">
           {navLinks.map((link) => (
-            <Link
+            <a
               key={link.title}
-              to={link.href}
-              className="text-foreground hover:text-motoBlue transition-colors text-lg font-medium py-2"
-              onClick={handleNavLinkClick}
+              href={link.href}
+              onClick={(e) => handleNavLinkClick(e, link.sectionId)}
+              className="text-foreground hover:text-motoBlue transition-colors text-lg font-medium py-2 cursor-pointer"
             >
               {link.title}
-            </Link>
+            </a>
           ))}
-          <Link 
-            to="/#contact" 
-            className="btn-primary self-start"
-            onClick={handleNavLinkClick}
+          <a
+            href="/#contact"
+            onClick={(e) => handleNavLinkClick(e, "contact")}
+            className="btn-primary self-start cursor-pointer"
           >
             Book a Trip
-          </Link>
+          </a>
         </div>
       </div>
     </nav>

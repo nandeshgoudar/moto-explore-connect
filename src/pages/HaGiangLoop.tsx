@@ -76,9 +76,9 @@ const HaGiangLoop = () => {
       {/* Hero Section */}
       <section className="relative h-[80vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-motoSlate/70 to-motoSlate/30 z-10"></div>
-        <div 
-          className="absolute inset-0 bg-cover bg-center" 
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1501854140801-50d01698950b')" }}
+        <div
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: "url('/assests/ha_giang_overview.JPG')" }}
         ></div>
         <div className="container-custom relative z-20 text-white">
           <MotionWrapper direction="up">
@@ -214,9 +214,9 @@ const HaGiangLoop = () => {
                 <CarouselItem>
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="https://images.unsplash.com/photo-1501854140801-50d01698950b" 
-                        alt="Ha Giang mountain vista" 
+                      <img
+                        src="/assests/ha_giang_1.JPG"
+                        alt="Ha Giang Loop motorcycle adventure"
                         className="w-full h-[400px] object-cover"
                       />
                     </div>
@@ -225,9 +225,9 @@ const HaGiangLoop = () => {
                 <CarouselItem>
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="https://images.unsplash.com/photo-1482938289607-e9573fc25ebb" 
-                        alt="Mountain river Ha Giang" 
+                      <img
+                        src="/assests/ha_giang_2.WEBP"
+                        alt="Ha Giang mountain roads"
                         className="w-full h-[400px] object-cover"
                       />
                     </div>
@@ -236,9 +236,9 @@ const HaGiangLoop = () => {
                 <CarouselItem>
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" 
-                        alt="Ha Giang landscape" 
+                      <img
+                        src="/assests/ha_giang_3.WEBP"
+                        alt="Ha Giang scenic views"
                         className="w-full h-[400px] object-cover"
                       />
                     </div>
@@ -247,9 +247,53 @@ const HaGiangLoop = () => {
                 <CarouselItem>
                   <div className="p-1">
                     <div className="overflow-hidden rounded-xl">
-                      <img 
-                        src="https://images.unsplash.com/photo-1426604966848-d7adac402bff" 
-                        alt="Rocky mountain landscape" 
+                      <img
+                        src="/assests/ha_giang_4.JPG"
+                        alt="Ha Giang karst landscapes"
+                        className="w-full h-[400px] object-cover"
+                      />
+                    </div>
+                  </div>
+                </CarouselItem>
+                <CarouselItem>
+                  <div className="p-1">
+                    <div className="overflow-hidden rounded-xl">
+                      <img
+                        src="https://images.unsplash.com/photo-1501854140801-50d01698950b"
+                        alt="Ha Giang mountain vista"
+                        className="w-full h-[400px] object-cover"
+                      />
+                    </div>
+                  </div>
+                </CarouselItem>
+                <CarouselItem>
+                  <div className="p-1">
+                    <div className="overflow-hidden rounded-xl">
+                      <img
+                        src="https://images.unsplash.com/photo-1482938289607-e9573fc25ebb"
+                        alt="Mountain river Ha Giang"
+                        className="w-full h-[400px] object-cover"
+                      />
+                    </div>
+                  </div>
+                </CarouselItem>
+                <CarouselItem>
+                  <div className="p-1">
+                    <div className="overflow-hidden rounded-xl">
+                      <img
+                        src="https://images.unsplash.com/photo-1469474968028-56623f02e42e"
+                        alt="Ha Giang landscape"
+                        className="w-full h-[400px] object-cover"
+                      />
+                    </div>
+                  </div>
+                </CarouselItem>
+                <CarouselItem>
+                  <div className="p-1">
+                    <div className="overflow-hidden rounded-xl">
+                      <img
+                        src="https://images.unsplash.com/photo-1426604966848-d7adac402bff"
+                        alt="Rocky mountain landscape"
                         className="w-full h-[400px] object-cover"
                       />
                     </div>
